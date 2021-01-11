@@ -84,12 +84,12 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 mmd_uuunyaa_tools needs your contribution!
 
 - Feature/Asset requests (material, lighting, etc)
-- Document writing / [#1](../../issues/1), [#4](../../issues/4)
-- Asset creation (lighting, materials, accessories, etc) / [#3](../../issues/3)
-- Asset maintenance / [#3](../../issues/3)
-- Software development / [#all](../../issues)
+- Document writing
+- Asset creation (lighting, materials, accessories, etc)
+- Asset maintenance
+- Software development
 
-If you are interested in any of the above, please contact me via the [issues](../../issues).
+If you are interested in any of the above, please contact me via the [issues](/UuuNyaa/blender_mmd_uuunyaa_tools/issues).
 
 ## Credits
 Lighting thumbnail images depict the character "Hatsune Miku" of Crypton Future Media, Inc. under the [Piapro Character License](http://piapro.jp/license/pcl/summary).
