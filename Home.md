@@ -83,9 +83,9 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 ## Contribution
 mmd_uuunyaa_tools needs your contribution!
 
-- Feature/Asset(material, lighting, ...) requests
+- Feature/Asset requests (material, lighting, etc)
 - Document writing / [#1](../../issues/1), [#4](../../issues/4)
-- Asset creation (lighting, materials, accessories, etc...) / [#3](../../issues/3)
+- Asset creation (lighting, materials, accessories, etc) / [#3](../../issues/3)
 - Asset maintenance / [#3](../../issues/3)
 - Software development / [#all](../../issues)
 
