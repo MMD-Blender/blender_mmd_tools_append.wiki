@@ -1,4 +1,6 @@
 # Welcome to the mmd_uuunyaa_tools wiki!
+**[日本語ページはこちら！](./Home.ja)**
+
 mmd_uuunyaa_tools is a blender addon for adjust scenes, models and materials in concert with [powroupi/blender_mmd_tools](https://github.com/powroupi/blender_mmd_tools).
 
 mmd_uuunyaa_toolsは[powroupi/blender_mmd_tools](https://github.com/powroupi/blender_mmd_tools)と連携してシーン、モデル、マテリアルを調整するためのBlenderアドオンです。
@@ -30,11 +32,11 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 | *How to use MMD UuuNyaa Tools* / *MMD UuuNyaa Toolsの使い方* |
 
 ### Setup Eevee render
-1. Goto View3D > Tool Shelf > MMD > **UuuNyaa Operator** Panel
+1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
 2. Press **Setup Render Engine for Eevee**
 
 ### Setup ligihting
-1. Goto Properties > World > **MMD UuuNyaa Lighting** Panel
+1. Goto Properties > World Properties > **MMD UuuNyaa Lighting** Panel
 2. Choose **lighting thumbnail icon**
 
 #### Available lighting presets
@@ -48,7 +50,7 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 
 #### Convert shaders for Eevee
 1. Select target mesh
-2. Goto View3D > Tool Shelf > MMD > **UuuNyaa Operator** Panel
+2. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
 3. Press **Convert Shaders for Eevee**
 
 #### Available material presets
