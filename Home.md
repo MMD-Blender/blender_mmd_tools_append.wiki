@@ -45,7 +45,7 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 | *Left Accent* | *God Ray* | *Backlight* |
 
 ### Setup materials
-1. Goto Properties > Material > **MMD UuuNyaa Material** Panel
+1. Goto Properties > Material Properties > **MMD UuuNyaa Material** Panel
 2. Choose **material thumbnail icon**
 
 #### Convert shaders for Eevee
