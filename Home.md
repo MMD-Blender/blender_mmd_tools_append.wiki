@@ -38,7 +38,7 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 ![UuuNyaa Asset Search Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetSearchPanel.jpg)
 
 #### Icons in the search results
-| Icon | State | Description | [Preferences](#Preferences) |
+| Icon | State | Description | Storage path in [Preferences](#Preferences) |
 |:--:|:--|:--|:--|
 | ⏳ | Downloading | The asset is downloading | Asset Cache Folder |
 | ☆ | Cached | The asset has been downloaded and is being cached | Asset Cache Folder |
