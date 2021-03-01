@@ -34,14 +34,15 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 ### Asset search
 1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Asset Search** Panel
 2. Use **Query and Results**
-   ![UuuNyaa Asset Search Panel](wiki/images/UuuNyaaAssetSearchPanel.jpg)
+
+![UuuNyaa Asset Search Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetSearchPanel.jpg)
 
 #### Icons in the search results
-| Icon | Description |
-|:--:|:--|
-| ⏳ | downloading |
-| ☆ | cached |
-| ★ | extracted |
+| Icon | State | Description | [Preferences](#Preferences) |
+|:--:|:--|:--|:--|
+| ⏳ | Downloading | The asset is downloading | Asset Cache Folder |
+| ☆ | Cached | The asset has been downloaded and is being cached | Asset Cache Folder |
+| ★ | Extracted | The asset is unpacked (eg. unzip, unrar). | Asset Extract Folder |
 
 ### Setup Eevee render
 1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
@@ -93,6 +94,10 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 | ![Liquid Water](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_WATER.png) | ![Liquid Cloudy](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_CLOUDY.png) |
 |:--:|:--:|
 | *Liquid Water* | *Liquid Cloudy* |
+
+### Preferences
+
+![Preferences](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/Preferences.jpg)
 
 ## Contribution
 mmd_uuunyaa_tools needs your contribution!
