@@ -34,8 +34,7 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 ### Asset search
 1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Asset Search** Panel
 2. Use **Query and Results**
-
-![UuuNyaa Asset Search Panel](wiki/images/UuuNyaaAssetSearchPanel.jpg)
+   ![UuuNyaa Asset Search Panel](wiki/images/UuuNyaaAssetSearchPanel.jpg)
 
 #### Icons in the search results
 | Icon | Description |
@@ -107,4 +106,5 @@ mmd_uuunyaa_tools needs your contribution!
 If you are interested in any of the above, please contact me via the [issues](/UuuNyaa/blender_mmd_uuunyaa_tools/issues).
 
 ## Credits
-Lighting thumbnail images depict the character "Hatsune Miku" of Crypton Future Media, Inc. under the [Piapro Character License](http://piapro.jp/license/pcl/summary).
+- Lighting thumbnail images depict the character "Hatsune Miku" of Crypton Future Media, Inc. under the [Piapro Character License](http://piapro.jp/license/pcl/summary).
+- UuuNyaa Asset Search Panel image depict the character "Aether", "Lumine", "Venti", "Fischl" of miHoYo Limited.
