@@ -103,6 +103,9 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 | *Liquid Water* / 水 | *Liquid Cloudy* / 液体 白濁 |
 
 ### プリファレンス
+1. Blenderプリファレンスを開き、アドオンタブを選択します。 (***編集 > プリファレンス... > アドオン***)
+2. アドオンダイアログの上部にある ***🔍 検索ボックスに "mmd" と入力*** します。
+3. ***Object: mmd_uuunyaa_tools を開き***ます。
 
 ![プリファレンス](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/Preferences.jpg)
 
