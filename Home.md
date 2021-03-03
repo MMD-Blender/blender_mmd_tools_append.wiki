@@ -11,7 +11,7 @@ mmd_uuunyaa_toolsは[powroupi/blender_mmd_tools](https://github.com/powroupi/ble
  - blender_mmd_tools **v0.7.0** or later
 
 #### (Optional) WinRAR or unrar
-If you want to extract RAR archives in Asset search feature.
+If you want to extract RAR archives in [Asset search](#asset-search) feature.
 | OS | Installation instructions |
 |--|--|
 | Windows | https://www.newsgroupreviews.com/winrar-installation.html<br>Then add to the PATH |
