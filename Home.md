@@ -39,7 +39,7 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 | *How to use MMD UuuNyaa Tools* / *MMD UuuNyaa Toolsの使い方* |
 
 ### Asset search
-1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Asset Search** Panel
+1. Goto 3D Viewport > Sidebar > Assets > **UuuNyaa Asset Search** Panel
 2. Use **Query and Results**
 
 ![UuuNyaa Asset Search Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetSearchPanel.jpg)
