@@ -8,6 +8,14 @@ mmd_uuunyaa_toolsは[powroupi/blender_mmd_tools](https://github.com/powroupi/ble
  - Blender **2.83** 以降
  - blender_mmd_tools **v0.7.0** 以降
 
+#### (任意) WinRARまたはunrar
+アセット検索でRARアーカイブを展開したいとき
+
+| OS | インストール手順 |
+|--|--|
+| Windows | [WinRAR インストール方法](https://www.google.com/search?q=WinRAR+%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)<br>そしてPATHに追加します。 |
+| Linux | https://www.unixtutorial.org/how-to-install-unrar-in-linux/ |
+
 ### アドオンのダウンロード
 mmd_uuunyaa_tools は [github のリリースページ](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/releases) からダウンロードできます。
  - https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/releases
@@ -30,6 +38,19 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 |:--:|
 | *MMD UuuNyaa Toolsの使い方* / *How to use MMD UuuNyaa Tools* |
 
+### アセット検索
+1. 3Dビューポート > サイドバー > Assets > **UuuNyaa Asset Search** パネルを開く
+2. **検索条件と検索結果** を使う
+
+![UuuNyaa Asset Search Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetSearchPanel.jpg)
+
+#### 検索結果のアイコン
+| アイコン | 状態 | 説明 | 保存パス [プリファレンス](#プリファレンス) |
+|:--:|--|--|--|
+| ⏳ | ダウンロード中 | アセットをダウンロードしています | Asset Cache Folder |
+| ☆ | キャッシュ済 | アセットをダウンロードしキャッシュしました | Asset Cache Folder |
+| ★ | 展開済 | アセットを展開しました (例. unzip, unrar). | Asset Extract Folder |
+
 ### Eeveeレンダーの設定
 1. 3Dビューポート > サイドバー > MMD > **UuuNyaa Operator** パネルを開く
 2. **Setup Render Engine for Eevee** ボタンを押す
@@ -41,7 +62,7 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 #### 利用可能な照明
 | <img alt="Left Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_LEFT_ACCENT.png" width="128" height="128"> | <img alt="Left Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_GOD_RAY.png" width="128" height="128"> | <img alt="Backlight" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_BACKLIGHT.png" width="128" height="128"> |
 |:--:|:--:|:--:|
-| *Left Accent* | *God Ray* | *Backlight* |
+| *Left Accent* / 左アクセント | *God Ray* / ゴッドレイ | *Backlight* / バックライト |
 
 ### マテリアルの設定
 1. プロパティ > マテリアルプロパティ > **MMD UuuNyaa Material** パネルを開く
@@ -59,7 +80,7 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 
 | ![Eye Highlight](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_EYE_HIGHLIGHT.png) | ![Eye White](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_EYE_WHITE.png) | ![Eye Iris](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_EYE_IRIS.png) | ![Eye Lash](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_EYE_LASH.png) |
 |:--:|:--:|:--:|:--:|
-| *Eye Highlight* / ハイライト | *Eye White* / 白目 | *Eye Iris* / 虹彩 | *Eye Lash* まつ毛 |
+| *Eye Highlight* / ハイライト | *Eye White* / 白目 | *Eye Iris* / 虹彩 | *Eye Lash* / まつ毛 |
 
 | ![Hair Matte](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_HAIR_MATTE.png) |
 |:--:|
@@ -80,6 +101,10 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 | ![Liquid Water](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_WATER.png) | ![Liquid Cloudy](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_CLOUDY.png) |
 |:--:|:--:|
 | *Liquid Water* / 水 | *Liquid Cloudy* / 液体 白濁 |
+
+### プリファレンス
+
+![プリファレンス](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/Preferences.jpg)
 
 ## 貢献方法
 mmd_uuunyaa_toolsにはあなたの貢献が必要です！
