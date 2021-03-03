@@ -10,6 +10,13 @@ mmd_uuunyaa_toolsは[powroupi/blender_mmd_tools](https://github.com/powroupi/ble
  - Blender **2.83** or later
  - blender_mmd_tools **v0.7.0** or later
 
+#### (Optional) WinRAR or unrar
+If you want to extract RAR archives in Asset search feature.
+| OS | Installation instructions |
+|--|--|
+| Windows | https://www.newsgroupreviews.com/winrar-installation.html<br>Then add to the PATH |
+| Linux | https://www.unixtutorial.org/how-to-install-unrar-in-linux/ |
+
 ### Download
 Download mmd_uuunyaa_tools from [the github release page](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/releases)
  - https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/releases
@@ -39,7 +46,7 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 
 #### Icons in the search results
 | Icon | State | Description | Storage path in [Preferences](#Preferences) |
-|:--:|:--|:--|:--|
+|:--:|--|--|--|
 | ⏳ | Downloading | The asset is downloading | Asset Cache Folder |
 | ☆ | Cached | The asset has been downloaded and is being cached | Asset Cache Folder |
 | ★ | Extracted | The asset is unpacked (eg. unzip, unrar). | Asset Extract Folder |
