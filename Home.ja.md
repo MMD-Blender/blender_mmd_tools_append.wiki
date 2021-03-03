@@ -42,7 +42,7 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 1. 3Dビューポート > サイドバー > Assets > **UuuNyaa Asset Search** パネルを開く
 2. **検索条件と検索結果** を使う
 
-![UuuNyaa Asset Search Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetSearchPanel.jpg)
+![アセット検索パネル](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetSearchPanel.jpg)
 
 #### 検索結果のアイコン
 | アイコン | 状態 | 説明 | 保存パス [プリファレンス](#プリファレンス) |
@@ -121,4 +121,5 @@ mmd_uuunyaa_toolsにはあなたの貢献が必要です！
 もし、上記のいずれかに興味があれば[issues](/UuuNyaa/blender_mmd_uuunyaa_tools/issues)からご連絡ください。
 
 ## クレジット
-照明サムネイル画像は[ピアプロ・キャラクター・ライセンス](http://piapro.jp/license/pcl/summary)に基づいてクリプトン・フューチャー・メディア株式会社のキャラクター「初音ミク」を描いたものです。
+- 照明サムネイル画像は[ピアプロ・キャラクター・ライセンス](http://piapro.jp/license/pcl/summary)に基づいてクリプトン・フューチャー・メディア株式会社のキャラクター「初音ミク」を描いたものです。
+- アセット検索パネル画像はmiHoYo Limitedのキャラクター「空」、「蛍」、「ウェンティ」、「フィッシュル」を描いたものです。
