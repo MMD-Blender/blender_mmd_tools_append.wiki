@@ -103,6 +103,9 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 | *Liquid Water* | *Liquid Cloudy* |
 
 ### Preferences
+1. Open the Blender User Preferences menu and select the Add-ons tab (***Edit > Preferences... > Add-ons***)
+2. Type ***"mmd" to 🔍 search box*** at the top of the Add-ons menu.
+3. Open the ***Object: mmd_uuunyaa_tools***
 
 ![Preferences](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/Preferences.jpg)
 
