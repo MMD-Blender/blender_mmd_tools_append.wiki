@@ -9,7 +9,7 @@ mmd_uuunyaa_toolsは[powroupi/blender_mmd_tools](https://github.com/powroupi/ble
  - blender_mmd_tools **v0.7.0** 以降
 
 #### (任意) WinRARまたはunrar
-アセット検索でRARアーカイブを展開したいとき
+[アセット検索](#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E6%A4%9C%E7%B4%A2)でRARアーカイブを展開したいとき
 
 | OS | インストール手順 |
 |--|--|
