@@ -7,6 +7,8 @@ The procedure is shown below.
 - [Debug the asset](#debug-the-asset)
 - [Delete the asset for debug](#debug-the-asset-for-debug)
 
+If you want to get all the assets that have not been debugged, see [All Assets Debugging](#all-assets-debugging).
+
 ### YouTube video available
 | [![How to use Asset Search feature](https://img.youtube.com/vi/QJqfsohDzPs/0.jpg)](https://youtu.be/QJqfsohDzPs) |
 |:--:|
@@ -79,7 +81,7 @@ Use metric units for height.
 
 ![UuuNyaa Assets Operator panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetOperatorPanel-fetch_an_asset_for_debug.jpg)
 
-## Debug the asset for debug
+## Debug the asset
 1. Goto 3D Viewport > Sidebar > Assets > ***UuuNyaa Asset Search*** Panel
 2. ***Search*** target asset
 3. ***Download*** target asset
@@ -88,3 +90,31 @@ Use metric units for height.
 ![UuuNyaa Asset Search panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetSearchPanel.jpg)
 
 If an error occurs, return to [Create a issue](#create-a-issue).
+
+## Delete the asset for debug
+1. Goto 3D Viewport > Sidebar > Assets > ***UuuNyaa Assets Operator*** Panel
+2. Press ***Delete Debug Asset JSON***
+
+![UuuNyaa Asset Search panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetOperatorPanel-delete_debug_asset_json.jpg)
+
+## Open to the public
+1. Make the issue belong to the ***[Public Assets](https://github.com/UuuNyaa/blender_mmd_assets/milestone/1)*** milestone
+2. Give the issue the ***"Official"*** label<br>If the model is officially distributed
+
+To retrieve assets that are not labeled "Official", see "All Assets Debugging".
+
+# All Assets Debugging
+For debugging purposes, you can update with any filter condition in UuuNyaa Asset Operator panel.
+1. Goto 3D Viewport > Sidebar > Assets > ***UuuNyaa Assets Operator*** Panel
+2. Specify ***Query***
+3. Press ***Update Assets JSON***
+
+![UuuNyaa Asset Search panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetOperatorPanel-update_assets_json_for_debug.jpg)
+
+### Query Examples
+| Query | Assets to be retrieved |
+|--|--|
+| `{'state': 'open', 'milestone': 1, 'labels': 'Official'}` | **Default**: Official debugged assets. |
+| `{'state': 'open', 'milestone': 1}` | **Recommended**: Debugged assets. |
+| `{'state': 'open'}` | **May crash**: Not debugged assets. |
+| `{}` | **⚠** ALL assets. **⚠** |
