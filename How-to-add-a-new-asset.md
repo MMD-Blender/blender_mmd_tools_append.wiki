@@ -10,7 +10,7 @@ The procedure is shown below.
 If you want to get all the assets that have not been debugged, see [All Assets Debugging](#all-assets-debugging).
 
 ### YouTube video available
-| [![How to use Asset Search feature](https://img.youtube.com/vi/QJqfsohDzPs/0.jpg)](https://youtu.be/QJqfsohDzPs) |
+| [![How to use Asset Search feature](https://img.youtube.com/vi/KYtEmL_sKm0/0.jpg)](https://youtu.be/KYtEmL_sKm0) |
 |:--:|
 | *How to use Asset Search feature* / *アセット検索機能の使い方* |
 
