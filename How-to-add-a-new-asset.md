@@ -38,6 +38,10 @@ You **MUST** write in the following format
 unzip(arguments); import_pmx('path/to.pmx',scale=0.08)
 ```</code></pre>
 
+As you can see, you can write code for a subset language of Python.
+I strictly [limit the statements](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/asset_search/assets.py#L254) that can be executed.
+If you find a bug, please let me know.
+
 #### Available actions
 <table>
 <thead>
