@@ -52,7 +52,7 @@ If you find a bug, please let me know.
 <tr><td>password</td><td>Specify the password for the zip.</td>
 <tr><td>unrar</td><td>password</td><td>Specify the password for the zip.</td>
 <tr><td rowspan=2>import_pmx</td><td></td><td>Specify the path of the model file. Corresponding file formats are .pmd and .pmx .</td>
-<tr><td>scale</td><td>Specify the import scale.</td>
+<tr><td>scale</td><td>Specify the import scale. If you are not sure, set it to 0.08.</td>
 </tbody>
 </table>
 
