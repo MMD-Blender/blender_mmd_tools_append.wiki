@@ -1,0 +1,90 @@
+## Overview
+You can register your models and other assets to be used by the Asset Search feature.
+The procedure is shown below.
+
+- [Create a issue](#create-a-issue)
+- [Download the asset for debug](#download-the-issue-for-debug)
+- [Debug the asset](#debug-the-asset)
+- [Delete the asset for debug](#debug-the-asset-for-debug)
+
+### YouTube video available
+| [![How to use Asset Search feature](https://img.youtube.com/vi/QJqfsohDzPs/0.jpg)](https://youtu.be/QJqfsohDzPs) |
+|:--:|
+| *How to use Asset Search feature* / *アセット検索機能の使い方* |
+
+## Create a issue
+1. ***Create a issue*** to https://github.com/UuuNyaa/blender_mmd_assets/issues
+2. Write first name on the ***issue title***
+3. Fill in the ***following sections***
+
+### thumbnail_url
+You **MUST** write in the following format
+```
+![thumbnail_url](https://thumnail.url/here.jpg)
+```
+Images can be pasted using the clipboard.
+
+### download_url
+You **MUST** write URL.
+```
+https://model.url/here.zip
+```
+### import_action
+You **MUST** write in the following format
+
+<pre><code>```python
+unzip(arguments); import_pmx('path/to.pmx',scale=0.08)
+```</code></pre>
+
+#### Available actions
+<table>
+<thead>
+<tr><th>Action</th><th>Arguments</th><th>Description</th>
+</thead>
+<tbody>
+<tr><td rowspan=2>unzip</td><td>encoding</td><td>Specify the encoding of file names in the zip. <a href="https://docs.python.org/3.7/library/codecs.html#standard-encodings">Click here for Available encodings</a></td>
+<tr><td>password</td><td>Specify the password for the zip.</td>
+<tr><td>unrar</td><td>password</td><td>Specify the password for the zip.</td>
+<tr><td rowspan=2>import_pmx</td><td></td><td>Specify the path of the model file. Corresponding file formats are .pmd and .pmx .</td>
+<tr><td>scale</td><td>Specify the import scale.</td>
+</tbody>
+</table>
+
+
+### aliases
+You **MUST** write in the following format
+```
+| en | English name, alias1, alias2, ... |
+|--|--|
+| ja | Japanese name, alias1, alias2, ... |
+```
+Fill in English and Japanese as much as possible.
+Use the [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) when appending in other languages.
+
+### note
+You should write in the following format
+```
+Birthday: January 1, Age: 99, Height: 1.000 m
+and your favorite information
+```
+
+Height is a particularly important piece of information.
+Use metric units for height.
+
+## Download the issue for debug
+1. Goto 3D Viewport > Sidebar > Assets > ***UuuNyaa Assets Operator*** Panel
+2. Specify ***issue #***
+3. Press ***Update Debug Asset JSON***
+4. Press ***Reload Asset JSONs***
+
+![UuuNyaa Assets Operator panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetOperatorPanel-fetch_an_asset_for_debug.jpg)
+
+## Debug the asset for debug
+1. Goto 3D Viewport > Sidebar > Assets > ***UuuNyaa Asset Search*** Panel
+2. ***Search*** target asset
+3. ***Download*** target asset
+4. ***Import*** target asset
+
+![UuuNyaa Asset Search panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetSearchPanel.jpg)
+
+If an error occurs, return to [Create a issue](#create-a-issue).
