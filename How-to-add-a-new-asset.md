@@ -73,7 +73,7 @@ unzip(arguments); import_pmx('path/to.pmx',scale=0.08)
 <tr><td>scale</td><td>Specify the import scale. If you are not sure, set it to 0.08.</td>
 <tr><td rowspan=2>import_collection</td><td></td><td>Specify the path of the model file. Corresponding file format is .blend .</td>
 <tr><td>collection_name</td><td>Specify the import collection name.</td>
-<tr><td rowspan=2>delete_objects</td><td>prefix</td><td>Specify the prefix of delete target object. If you want to target Rigify widget objects, specify `'WGT-'`.</td>
+<tr><td rowspan=2>delete_objects</td><td>prefix</td><td>Specify the prefix of delete target object. If you want to target Rigify widget objects, specify <code>'WGT-'</code>.</td>
 <tr><td>suffix</td><td>Specify the suffix of delete target object.</td>
 </tbody>
 </table>
