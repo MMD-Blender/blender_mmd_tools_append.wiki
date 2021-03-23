@@ -26,21 +26,12 @@ You **MUST** write in the following format
 ```
 Images can be pasted using the clipboard.
 
-### download_url
-You **MUST** write URL.
-```
-https://model.url/here.zip
-```
-### import_action
+### download_action
 You **MUST** write in the following format
 
 <pre><code>```python
-unzip(arguments); import_pmx('path/to.pmx',scale=0.08)
+get('https://model.url/here.zip')
 ```</code></pre>
-
-As you can see, you can write code for a subset language of Python.
-I strictly [limit the statements](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/asset_search/assets.py#L254) that can be executed.
-If you find a bug, please let me know.
 
 #### Available actions
 <table>
@@ -48,14 +39,44 @@ If you find a bug, please let me know.
 <tr><th>Action</th><th>Arguments</th><th>Description</th>
 </thead>
 <tbody>
+<tr><td>get</td><td>url</td><td>Specify the URL for download.</td>
+<tr><td rowspan=2>tstorage</td><td>url</td><td>Specify the tstorage URL for download</td>
+<tr><td>password</td><td>Specify the password for download.</td>
+<tr><td rowspan=2>smutbase</td><td>url</td><td>Specify the SmutBase URL for download</td>
+<tr><td>password</td><td>Specify the password for download.</td>
+</tbody>
+</table>
+
+
+### import_action
+You **MUST** write in the following format
+
+<pre><code>```python
+unzip(arguments); import_pmx('path/to.pmx',scale=0.08)
+```</code></pre>
+
+#### Available actions
+<table>
+<thead>
+<tr><th>Action</th><th>Arguments</th><th>Description</th>
+</thead>
+<tbody>
+<tr><td>link</td><td></td><td>Specify the extract destination filename.</td>
 <tr><td rowspan=2>unzip</td><td>encoding</td><td>Specify the encoding of file names in the zip. <a href="https://docs.python.org/3.7/library/codecs.html#standard-encodings">Click here for Available encodings</a></td>
 <tr><td>password</td><td>Specify the password for the zip.</td>
 <tr><td>unrar</td><td>password</td><td>Specify the password for the zip.</td>
 <tr><td rowspan=2>import_pmx</td><td></td><td>Specify the path of the model file. Corresponding file formats are .pmd and .pmx .</td>
 <tr><td>scale</td><td>Specify the import scale. If you are not sure, set it to 0.08.</td>
+<tr><td rowspan=2>import_vmd</td><td></td><td>Specify the path of the model file. Corresponding file format is .vmd .</td>
+<tr><td>scale</td><td>Specify the import scale. If you are not sure, set it to 0.08.</td>
+<tr><td rowspan=2>import_vpd</td><td></td><td>Specify the path of the model file. Corresponding file format is .vpd .</td>
+<tr><td>scale</td><td>Specify the import scale. If you are not sure, set it to 0.08.</td>
+<tr><td rowspan=2>import_collection</td><td></td><td>Specify the path of the model file. Corresponding file format is .blend .</td>
+<tr><td>collection_name</td><td>Specify the import collection name.</td>
+<tr><td rowspan=2>delete_objects</td><td>prefix</td><td>Specify the prefix of delete target object. If you want to target Rigify widget objects, specify `'WGT-'`.</td>
+<tr><td>suffix</td><td>Specify the suffix of delete target object.</td>
 </tbody>
 </table>
-
 
 ### aliases
 You **MUST** write in the following format
@@ -122,3 +143,8 @@ For debugging purposes, you can update with any filter condition in UuuNyaa Asse
 | `{'state': 'open', 'milestone': 1}` | **Recommended**: Debugged assets. |
 | `{'state': 'open'}` | **May crash**: Not debugged assets. |
 | `{}` | **⚠** ALL assets. **⚠** |
+
+## Security considerations
+As you can see, you can write code for a subset language of Python in [download_action](#download_action) and [import_action](#import_action).
+I strictly [limit the statements](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/asset_search/assets.py#L254) that can be executed.
+If you find a bug, please report it via the [issues](/UuuNyaa/blender_mmd_uuunyaa_tools/issues).
