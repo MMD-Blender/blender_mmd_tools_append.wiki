@@ -42,7 +42,8 @@ get('https://model.url/here.zip')
 <tr><td>get</td><td>url</td><td>Specify the URL for download.</td>
 <tr><td rowspan=2>tstorage</td><td>url</td><td>Specify the tstorage URL for download</td>
 <tr><td>password</td><td>Specify the password for download.</td>
-<tr><td rowspan=2>smutbase</td><td>url</td><td>Specify the SmutBase URL for download</td>
+<tr><td>smutbase</td><td>url</td><td>Specify the SmutBase URL for download</td>
+<tr><td rowspan=2>bowlroll</td><td>url</td><td>Specify the BowlRoll URL for download</td>
 <tr><td>password</td><td>Specify the password for download.</td>
 </tbody>
 </table>
