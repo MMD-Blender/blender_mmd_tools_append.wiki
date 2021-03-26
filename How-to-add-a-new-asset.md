@@ -65,7 +65,8 @@ unzip(arguments); import_pmx('path/to.pmx',scale=0.08)
 <tr><td>link</td><td></td><td>Specify the extract destination filename.</td>
 <tr><td rowspan=2>unzip</td><td>encoding</td><td>Specify the encoding of file names in the zip. <a href="https://docs.python.org/3.7/library/codecs.html#standard-encodings">Click here for Available encodings</a></td>
 <tr><td>password</td><td>Specify the password for the zip.</td>
-<tr><td>unrar</td><td>password</td><td>Specify the password for the zip.</td>
+<tr><td>un7zip</td><td>password</td><td>Specify the password for the 7-zip.</td>
+<tr><td>unrar</td><td>password</td><td>Specify the password for the RAR.</td>
 <tr><td rowspan=2>import_pmx</td><td></td><td>Specify the path of the model file. Corresponding file formats are .pmd and .pmx .</td>
 <tr><td>scale</td><td>Specify the import scale. If you are not sure, set it to 0.08.</td>
 <tr><td rowspan=2>import_vmd</td><td></td><td>Specify the path of the model file. Corresponding file format is .vmd .</td>
