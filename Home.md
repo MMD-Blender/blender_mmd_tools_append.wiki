@@ -6,16 +6,6 @@ mmd_uuunyaa_tools is a blender addon for adjust scenes, models and materials in 
 mmd_uuunyaa_toolsは[powroupi/blender_mmd_tools](https://github.com/powroupi/blender_mmd_tools)と連携してシーン、モデル、マテリアルを調整するためのBlenderアドオンです。
 
 ## Installation
-### Requirements
- - Blender **2.83** or later
- - blender_mmd_tools **v0.7.0** or later
-
-#### (Optional) WinRAR or unrar
-If you want to extract RAR archives in [Asset search](#asset-search) feature.
-| OS | Installation instructions |
-|--|--|
-| Windows | https://www.newsgroupreviews.com/winrar-installation.html<br>Then add to the PATH |
-| Linux | https://www.unixtutorial.org/how-to-install-unrar-in-linux/ |
 
 ### Download
 Download mmd_uuunyaa_tools from [the github release page](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/releases)
@@ -30,6 +20,26 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 2. Click the ***Install...*** button at the top of the Add-ons menu. This will open a file menu where you can select the mmd_uuunyaa_tools addon .zip file.
 3. After installing the addon .zip file, Blender will filter the addons list to only show the mmd_uuunyaa_tools addon. ***Click the checkbox*** next to the title to enable the addon.
 4. ***Restart Blender***. A Blender restart is maybe required to complete the installation.
+
+![Install video](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/install.gif)
+
+### Requirements
+ - Blender **2.83** or later
+ - blender_mmd_tools **v0.7.0** or later
+
+#### (Optional) 7-zip or p7zip-full
+If you want to extract 7-zip archives in [Asset search](#asset-search) feature.
+| OS | Installation instructions |
+|--|--|
+| Windows | https://www.newsgroupreviews.com/7-zip-installation.html |
+| Linux | run `sudo {apt,yum,dnf,snap} install p7zip-full` |
+
+#### (Optional) WinRAR or unrar
+If you want to extract RAR archives in [Asset search](#asset-search) feature.
+| OS | Installation instructions |
+|--|--|
+| Windows | https://www.newsgroupreviews.com/winrar-installation.html<br>Then add to the PATH |
+| Linux | run `sudo {apt,yum,dnf,snap} install unrar` |
 
 
 ## Usage
