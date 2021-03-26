@@ -32,14 +32,14 @@ If you want to extract 7-zip archives in [Asset search](#asset-search) feature.
 | OS | Installation instructions |
 |--|--|
 | Windows | https://www.newsgroupreviews.com/7-zip-installation.html |
-| Linux | run `sudo {apt,yum,dnf,snap} install p7zip-full` |
+| Linux | Run command `sudo {apt,yum,dnf,snap} install p7zip-full` |
 
 #### (Optional) WinRAR or unrar
 If you want to extract RAR archives in [Asset search](#asset-search) feature.
 | OS | Installation instructions |
 |--|--|
 | Windows | https://www.newsgroupreviews.com/winrar-installation.html<br>Then add to the PATH |
-| Linux | run `sudo {apt,yum,dnf,snap} install unrar` |
+| Linux | Run command `sudo {apt,yum,dnf,snap} install unrar` |
 
 
 ## Usage
