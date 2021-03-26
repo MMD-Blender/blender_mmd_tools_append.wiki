@@ -4,17 +4,6 @@
 mmd_uuunyaa_toolsは[powroupi/blender_mmd_tools](https://github.com/powroupi/blender_mmd_tools)と連携してシーン、モデル、マテリアルを調整するためのBlenderアドオンです。
 
 ## インストール
-### 動作環境
- - Blender **2.83** 以降
- - blender_mmd_tools **v0.7.0** 以降
-
-#### (任意) WinRARまたはunrar
-[アセット検索](#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E6%A4%9C%E7%B4%A2)でRARアーカイブを展開したいとき
-
-| OS | インストール手順 |
-|--|--|
-| Windows | [WinRAR インストール方法](https://www.google.com/search?q=WinRAR+%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)<br>そしてPATHに追加します。 |
-| Linux | https://www.unixtutorial.org/how-to-install-unrar-in-linux/ |
 
 ### アドオンのダウンロード
 mmd_uuunyaa_tools は [github のリリースページ](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/releases) からダウンロードできます。
@@ -31,6 +20,26 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 3. アドオン .zip のインストールが終わったら、mmd_uuunyaa_toolsアドオンだけが表示された状態になります。アドオン名の前の ***チェックボックスをクリック*** してアドオンを有効化します。
 4. ***Blenderを再起動*** します。アドオンのインストールを完了するにはおそらくBlenderの再起動が必要です。
 
+    ![Install video](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/install.gif)
+
+### 動作環境
+ - Blender **2.83** 以降
+ - blender_mmd_tools **v0.7.0** 以降
+
+#### (任意) 7-zipまたはp7zip-full
+[アセット検索](#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E6%A4%9C%E7%B4%A2)で7-zipアーカイブを展開したいとき
+| OS | インストール手順 |
+|--|--|
+| Windows | https://www.newsgroupreviews.com/7-zip-installation.html |
+| Linux | `sudo {apt,yum,dnf,snap} install p7zip-full` コマンドを実行 |
+
+#### (任意) WinRARまたはunrar
+[アセット検索](#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E6%A4%9C%E7%B4%A2)でRARアーカイブを展開したいとき
+
+| OS | インストール手順 |
+|--|--|
+| Windows | [WinRAR インストール方法](https://www.google.com/search?q=WinRAR+%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)<br>そしてPATHに追加します。 |
+| Linux | `sudo {apt,yum,dnf,snap} install unrar` コマンドを実行 |
 
 ## 使用方法
 ### YouTube 解説動画
