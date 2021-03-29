@@ -63,9 +63,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 
 
 #### How to use unofficial assets
-The default setting is only available for official models and official distributions by modelers.
-You can use unofficial assets by following steps:
-
+[Click here for the list of available assets](/UuuNyaa/blender_mmd_assets/issues).
 1. Goto 3D Viewport > Sidebar > Assets > **UuuNyaa Assets Operator** Panel
 2. Open **▼ Debug** pane
 3. Edit **Query to `{'state': 'open', 'milestone': 1}`**
