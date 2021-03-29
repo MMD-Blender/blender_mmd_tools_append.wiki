@@ -61,6 +61,19 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 | ☆ | Cached | The asset has been downloaded and is being cached | Asset Cache Folder |
 | ★ | Extracted | The asset is unpacked (eg. unzip, unrar). | Asset Extract Folder |
 
+
+#### How to use unofficial assets
+The default setting is only available for official models and official distributions by modelers.
+You can use unofficial assets by following steps:
+
+1. Goto 3D Viewport > Sidebar > Assets > **UuuNyaa Assets Operator** Panel
+2. Open **▼ Debug** pane
+3. Edit **Query to `{'state': 'open', 'milestone': 1}`**
+4. Press **Update Assets JSON by query**
+5. Press **Reload Asset JSONs**
+
+![UuuNyaa Assets Operator Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetOperatorPanel-use_unofficial_assets.jpg)
+
 ### Setup Eevee render
 1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
 2. Press **Setup Render Engine for Eevee**
