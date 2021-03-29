@@ -20,7 +20,7 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 3. アドオン .zip のインストールが終わったら、mmd_uuunyaa_toolsアドオンだけが表示された状態になります。アドオン名の前の ***チェックボックスをクリック*** してアドオンを有効化します。
 4. ***Blenderを再起動*** します。アドオンのインストールを完了するにはおそらくBlenderの再起動が必要です。
 
-    ![Install video](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/install.gif)
+![Install video](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/install.gif)
 
 ### 動作環境
  - Blender **2.83** 以降
@@ -59,6 +59,17 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 | ⏳ | ダウンロード中 | アセットをダウンロードしています | Asset Cache Folder |
 | ☆ | キャッシュ済 | アセットをダウンロードしキャッシュしました | Asset Cache Folder |
 | ★ | 展開済 | アセットを展開しました (例. unzip, unrar). | Asset Extract Folder |
+
+#### 非公式アセットの使い方
+[利用可能なアセット一覧はこちら](/UuuNyaa/blender_mmd_assets/issues)
+1. 3Dビューポート > サイドバー > Assets > **UuuNyaa Assets Operator** パネルを開く
+2. **▼ Debug** ペインを開く
+3. **Query を `{'state': 'open', 'milestone': 1}`** に編集
+4. **Update Assets JSON by query** ボタンを押す
+5. **Reload Asset JSONs** ボタンを押す
+
+![UuuNyaa Assets Operator Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetOperatorPanel-use_unofficial_assets.jpg)
+
 
 ### Eeveeレンダーの設定
 1. 3Dビューポート > サイドバー > MMD > **UuuNyaa Operator** パネルを開く
