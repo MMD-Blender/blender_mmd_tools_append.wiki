@@ -26,6 +26,12 @@ You **MUST** write in the following format
 ```
 Images can be pasted using the clipboard.
 
+### source_url
+You **MUST** write in the following format
+<pre>
+https://model/source/url
+</pre>
+
 ### download_action
 You **MUST** write in the following format
 
@@ -44,6 +50,9 @@ get('https://model.url/here.zip')
 <tr><td>password</td><td>Specify the password for download.</td>
 <tr><td>smutbase</td><td>url</td><td>Specify the SmutBase URL for download</td>
 <tr><td rowspan=2>bowlroll</td><td>url</td><td>Specify the BowlRoll URL for download</td>
+<tr><td>password</td><td>Specify the password for download.</td>
+<tr><td>gdrive</td><td>url</td><td>Specify the Google Drive URL for download</td>
+<tr><td rowspan=2>uploader</td><td>url</td><td>Specify the uploader.jp URL for download</td>
 <tr><td>password</td><td>Specify the password for download.</td>
 </tbody>
 </table>
@@ -73,8 +82,8 @@ unzip(arguments); import_pmx('path/to.pmx',scale=0.08)
 <tr><td>scale</td><td>Specify the import scale. If you are not sure, set it to 0.08.</td>
 <tr><td rowspan=2>import_vpd</td><td></td><td>Specify the path of the model file. Corresponding file format is .vpd .</td>
 <tr><td>scale</td><td>Specify the import scale. If you are not sure, set it to 0.08.</td>
-<tr><td rowspan=2>import_collection</td><td></td><td>Specify the path of the model file. Corresponding file format is .blend .</td>
-<tr><td>collection_name</td><td>Specify the import collection name.</td>
+<tr><td rowspan=2>import_collections</td><td></td><td>Specify the path of the model file. Corresponding file format is .blend .</td>
+<tr><td>collection_names</td><td>Specify the import collection names.</td>
 <tr><td rowspan=2>delete_objects</td><td>prefix</td><td>Specify the prefix of delete target object. If you want to target Rigify widget objects, specify <code>'WGT-'</code>.</td>
 <tr><td>suffix</td><td>Specify the suffix of delete target object.</td>
 </tbody>
