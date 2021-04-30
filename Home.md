@@ -27,6 +27,11 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
  - Blender **2.83** or later
  - blender_mmd_tools **v0.7.0** or later
 
+#### (Optional) Rigify add-on
+If you want to use [MMD Rigify Integration](#mmd-rigify-integration) feature.
+- Open Blender and go to **Preferences** then the **Add-ons** tab.
+- Click **Rigging** then **Rigify** to enable the script.
+
 #### (Optional) 7-zip or p7zip-full
 If you want to extract 7-zip archives in [Asset search](#asset-search) feature.
 | OS | Installation instructions |
@@ -47,6 +52,40 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 | [![How to use MMD UuuNyaa Tools](https://img.youtube.com/vi/QJqfsohDzPs/0.jpg)](https://youtu.be/QJqfsohDzPs) |
 |:--:|
 | *How to use MMD UuuNyaa Tools* / *MMD UuuNyaa Toolsの使い方* |
+
+### MMD Rigify Integration
+
+#### Convert a MMD armature to Rigify compatible
+1. Select a target **MMD armature**
+2. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
+3. Press **Add Metarig**
+4. Select the **Metarig** that was added
+5. Goto Properties > Object Data Properties > **Rigify Buttons** Panel
+6. Press **Generate Rig**
+7. Remove (or Hide) unnecessary **Metarig**
+8. Select the **MMD and Rigify armatures**
+9. Press **Integrate Armatures**
+
+#### Convert a Rigify armature to MMD compatible
+1. Select a target **Rigify armature**
+2. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
+3. Press **Convert to MMD compatible**
+4. Press **Apply MMD rest pose**
+
+#### Control the armature properties
+1. Select a target **Armature**
+2. Goto 3D Viewport > Sidebar > Item > **UuuNyaa MMD Rigify** Panel
+
+![UuuNyaa MMD Rigify Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaMMDRigifyPanel.jpg)
+
+| Property | Range | Description |
+|--|:--:|--|
+| MMD-Rigify > Bind | Weak 0⇔1 Strong | The binding strength of MMD bones to Rigify bones |
+| MMD-Rigify > Eyes | MMD 0⇔1 Rigify | Eyes control switch |
+| MMD-Rigify > Toe.L/R | MMD 0⇔1 Rigify | Toes control switch |
+| IK-FK > Arm.L/R | IK 0⇔1 FK | Arms control switch |
+| IK-FK > Leg.L/R | IK 0⇔1 FK | Legs control switch |
+
 
 ### Asset search
 1. Goto 3D Viewport > Sidebar > Assets > **UuuNyaa Asset Search** Panel
@@ -76,6 +115,11 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
 2. Press **Setup Render Engine for Eevee**
 
+### Convert shaders for Eevee
+1. Select target mesh
+2. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
+3. Press **Convert Shaders for Eevee**
+
 ### Setup ligihting
 1. Goto Properties > World Properties > **MMD UuuNyaa Lighting** Panel
 2. Choose **lighting thumbnail icon**
@@ -88,11 +132,6 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 ### Setup materials
 1. Goto Properties > Material Properties > **MMD UuuNyaa Material** Panel
 2. Choose **material thumbnail icon**
-
-#### Convert shaders for Eevee
-1. Select target mesh
-2. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
-3. Press **Convert Shaders for Eevee**
 
 #### Available material presets
 | ![MATERIAL_RESET](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_RESET.png) | ![Transparent](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_TRANSPARENT.png) |
