@@ -53,6 +53,10 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |:--:|
 | *How to use MMD UuuNyaa Tools* / *MMD UuuNyaa Toolsの使い方* |
 
+| [![How to use MMD UuuNyaa Tools's MMD Rigify integration feature](https://img.youtube.com/vi/av9rYRu0F8c/0.jpg)](https://youtu.be/av9rYRu0F8c) |
+|:--:|
+| *MMD Rigify integration feature* / *MMD Rigify統合機能の使い方* |
+
 ### MMD Rigify Integration
 
 #### Convert a MMD armature to Rigify compatible
