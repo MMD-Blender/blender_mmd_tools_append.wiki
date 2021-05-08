@@ -26,6 +26,11 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
  - Blender **2.83** 以降
  - blender_mmd_tools **v0.7.0** 以降
 
+#### (任意) Rigifyアドオン
+[MMD Rigify統合](#mmd-rigify-integration)機能を使いたいとき
+1. Blenderプリファレンスを開き、アドオンタブを選択する (***編集 > プリファレンス... > アドオン***)
+2. **リギング**を選択し、**Rigify**を有効化する
+
 #### (任意) 7-zipまたはp7zip-full
 [アセット検索](#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E6%A4%9C%E7%B4%A2)で7-zipアーカイブを展開したいとき
 | OS | インストール手順 |
@@ -46,6 +51,44 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 | [![How to use MMD UuuNyaa Tools](https://img.youtube.com/vi/QJqfsohDzPs/0.jpg)](https://youtu.be/QJqfsohDzPs) |
 |:--:|
 | *MMD UuuNyaa Toolsの使い方* / *How to use MMD UuuNyaa Tools* |
+
+| [![How to use MMD UuuNyaa Tools's MMD Rigify integration feature](https://img.youtube.com/vi/av9rYRu0F8c/0.jpg)](https://youtu.be/av9rYRu0F8c) |
+|:--:|
+| *MMD Rigify integration feature* / *MMD Rigify統合機能の使い方* |
+
+### MMD Rigify統合
+
+#### MMDアーマチュアをRigify互換化
+1. 対象とする **MMDアーマチュア** を選択する
+2. 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** パネルを開く
+3. **Add Metarig** ボタンを押す
+4. 追加された **Metarig** を選択する
+5. Properties > Object Data Properties > **Rigify Buttons** パネルを開く
+6. **Generate Rig** ボタンを押す
+7. 不必要になった **Metarig** を削除(または非表示に)する
+8. **MMDとRigifyアーマチュア** を両方選択する
+9. **Integrate Armatures** ボタンを押す
+
+#### RigifyアーマチュアをMMD互換化
+1. 対象とする **Rigify armature** を選択する
+2. 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** パネルを開く
+3. **Convert to MMD compatible** ボタンを押す
+4. **Apply MMD rest pose** ボタンを押す
+
+#### アーマチュアプロパティの制御
+1. 対象とする **アーマチュア** を選択する
+2. 3D Viewport > Sidebar > Item > **UuuNyaa MMD Rigify** パネルを開く
+
+![UuuNyaa MMD Rigify Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaMMDRigifyPanel.jpg)
+
+| プロパティ | 値域 | 説明 |
+|--|:--:|--|
+| MMD-Rigify > Bind | 弱 0⇔1 強 | MMDボーンのRigifyボーン束縛強度 |
+| MMD-Rigify > Eyes | MMD 0⇔1 Rigify | 目制御切替 |
+| MMD-Rigify > Leg.L/R | MMD 0⇔1 Rigify | 足制御切替 |
+| MMD-Rigify > Toe.L/R | MMD 0⇔1 Rigify | つま先制御切替 |
+| IK-FK > Arm.L/R | IK 0⇔1 FK | 腕 IK-FK 制御切替 |
+| IK-FK > Leg.L/R | IK 0⇔1 FK | 足 IK-FK 制御切替 |
 
 ### アセット検索
 1. 3Dビューポート > サイドバー > Assets > **UuuNyaa Asset Search** パネルを開く
@@ -75,6 +118,11 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 1. 3Dビューポート > サイドバー > MMD > **UuuNyaa Operator** パネルを開く
 2. **Setup Render Engine for Eevee** ボタンを押す
 
+#### Eevee用シェーダー変換
+1. 対象のメッシュを選択する
+2. 3Dビューポート > サイドバー > MMD > **UuuNyaa Operator** パネルを開く
+3. **Convert Shaders for Eevee** ボタンを押す
+
 ### 照明の設定
 1. プロパティ > ワールドプロパティ > **MMD UuuNyaa Lighting** パネルを開く
 2. **照明サムネイルアイコン** を選択する
@@ -88,10 +136,9 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 1. プロパティ > マテリアルプロパティ > **MMD UuuNyaa Material** パネルを開く
 2. **マテリアルサムネイルアイコン** を選択する
 
-#### Eevee用シェーダー変換
-1. 対象のメッシュを選択する
-1. 3Dビューポート > サイドバー > MMD > **UuuNyaa Operator** パネルを開く
-3. **Convert Shaders for Eevee** ボタンを押す
+| ![Example of Metal Noble and Gem](https://user-images.githubusercontent.com/70152495/117554687-29ed5480-b094-11eb-879a-62f6499cc44c.gif) |
+|:--:|
+| *貴金属と宝石の利用例* |
 
 #### 利用可能なマテリアル
 | ![MATERIAL_RESET](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_RESET.png) | ![Transparent](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_TRANSPARENT.png) |
@@ -114,9 +161,18 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 |:--:|:--:|:--:|:--:|
 | *Fabric Bump* / 布地 凹凸 | *Fabric Wave* / 布地 波形 | *Fabric Knit* / 編物 | *Fabric Leather* / 革 |
 
-| ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Emission](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_EMISSION.png) |
+
+| ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_EMISSION.png) |
+|:--:|:--:|:--:|
+| *Plastic Gloss* / 樹脂 光沢 | *Plastic Matte* / 樹脂 つや消し | *Plastic Emission* / 樹脂 発光 |
+
+| ![Metal Noble](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_METAL_NOBLE.png) | ![Metal Base](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_METAL_BASE.png) |
 |:--:|:--:|
-| *Plastic Gloss* / 樹脂 光沢 | *Plastic Emission* / 樹脂 発光 |
+| *Metal Noble* / 貴金属 | *Metal Base* / 卑金属 |
+
+| ![Gem](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_GEM.png) |
+|:--:|
+| *Gem* / 宝石|
 
 | ![Liquid Water](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_WATER.png) | ![Liquid Cloudy](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_CLOUDY.png) |
 |:--:|:--:|
