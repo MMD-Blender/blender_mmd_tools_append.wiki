@@ -27,7 +27,7 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
  - blender_mmd_tools **v0.7.0** 以降
 
 #### (任意) Rigifyアドオン
-[MMD Rigify統合](#mmd-rigify-integration)機能を使いたいとき
+[MMD Rigify統合](#mmd-rigify統合)機能を使いたいとき
 1. Blenderプリファレンスを開き、アドオンタブを選択する (***編集 > プリファレンス... > アドオン***)
 2. **リギング**を選択し、**Rigify**を有効化する
 
