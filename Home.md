@@ -86,9 +86,10 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |--|:--:|--|
 | MMD-Rigify > Bind | Weak 0⇔1 Strong | The binding strength of MMD bones to Rigify bones |
 | MMD-Rigify > Eyes | MMD 0⇔1 Rigify | Eyes control switch |
+| MMD-Rigify > Leg.L/R | MMD 0⇔1 Rigify | Legs control switch |
 | MMD-Rigify > Toe.L/R | MMD 0⇔1 Rigify | Toes control switch |
-| IK-FK > Arm.L/R | IK 0⇔1 FK | Arms control switch |
-| IK-FK > Leg.L/R | IK 0⇔1 FK | Legs control switch |
+| IK-FK > Arm.L/R | IK 0⇔1 FK | Arms IK-FK control switch |
+| IK-FK > Leg.L/R | IK 0⇔1 FK | Legs IK-FK control switch |
 
 
 ### Asset search
@@ -137,6 +138,10 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 1. Goto Properties > Material Properties > **MMD UuuNyaa Material** Panel
 2. Choose **material thumbnail icon**
 
+| ![Example of Metal Noble and Gem](https://user-images.githubusercontent.com/70152495/117554687-29ed5480-b094-11eb-879a-62f6499cc44c.gif) |
+|:--:|
+| *Example of Metal Noble and Gem* |
+
 #### Available material presets
 | ![MATERIAL_RESET](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_RESET.png) | ![Transparent](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_TRANSPARENT.png) |
 |:--:|:--:|
@@ -158,9 +163,17 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |:--:|:--:|:--:|:--:|
 | *Fabric Bump* | *Fabric Wave* | *Fabric Knit* | *Fabric Leather* |
 
-| ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Emission](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_EMISSION.png) |
+| ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_EMISSION.png) |
+|:--:|:--:|:--:|
+| *Plastic Gloss* | *Plastic Matte* | *Plastic Emission* |
+
+| ![Metal Noble](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_METAL_NOBLE.png) | ![Metal Base](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_METAL_BASE.png) |
 |:--:|:--:|
-| *Plastic Gloss* | *Plastic Emission* |
+| *Metal Noble* | *Metal Base* |
+
+| ![Gem](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_GEM.png) |
+|:--:|
+| *Gem* |
 
 | ![Liquid Water](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_WATER.png) | ![Liquid Cloudy](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_CLOUDY.png) |
 |:--:|:--:|
