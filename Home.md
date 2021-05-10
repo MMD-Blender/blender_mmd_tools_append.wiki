@@ -159,13 +159,13 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |:--:|:--:|
 | *Skin Mucosa* | *Skin Bump* |
 
-| ![Fabric Bump](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_BUMP.png) | ![Fabric Wave](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_WAVE.png) | ![Fabric Knit](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_KNIT.png) | ![Fabric Leather](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_LEATHER.png) |
-|:--:|:--:|:--:|:--:|
-| *Fabric Bump* | *Fabric Wave* | *Fabric Knit* | *Fabric Leather* |
+| ![Fabric Cotton](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_COTTON.png) | ![Fabric Silk](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_SILK.png) | ![Fabric Bump](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_BUMP.png) | ![Fabric Wave](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_WAVE.png) | ![Fabric Knit](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_KNIT.png) | ![Fabric Leather](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_LEATHER.png) |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| *Fabric Cotton* | *Fabric Silk* | *Fabric Bump* | *Fabric Wave* | *Fabric Knit* | *Fabric Leather* |
 
-| ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_EMISSION.png) |
-|:--:|:--:|:--:|
-| *Plastic Gloss* | *Plastic Matte* | *Plastic Emission* |
+| ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_EMISSION.png) | ![Plastic Bump](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_BUMP.png) |
+|:--:|:--:|:--:|:--:|
+| *Plastic Gloss* | *Plastic Matte* | *Plastic Emission* | *Plastic Bump* |
 
 | ![Metal Noble](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_METAL_NOBLE.png) | ![Metal Base](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_METAL_BASE.png) |
 |:--:|:--:|
