@@ -63,7 +63,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 1. Select a target **MMD armature**
 2. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
 3. Press **Add Metarig**
-    * check the **Clean Koikatsu Armature** if you want to use koikatsu export models
+    * check the **Clean Koikatsu Armature** if you want to use koikatsu export models [#23](/UuuNyaa/blender_mmd_uuunyaa_tools/issues/23#issuecomment-840535061)
 4. Select the **Metarig** that was added
 5. Goto Properties > Object Data Properties > **Rigify Buttons** Panel
 6. Press **Generate Rig**
