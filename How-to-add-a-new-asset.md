@@ -159,5 +159,5 @@ For debugging purposes, you can update with any filter condition in UuuNyaa Asse
 
 ## Security considerations
 As you can see, you can write code for a subset language of Python in [download_action](#download_action) and [import_action](#import_action).
-I strictly [limit the statements](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/asset_search/assets.py#L254) that can be executed.
+I strictly [limit the statements](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/asset_search/actions.py#L25) that can be executed.
 If you find a bug, please report it via the [issues](/UuuNyaa/blender_mmd_uuunyaa_tools/issues).
