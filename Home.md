@@ -53,11 +53,10 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |:--:|
 | *How to use MMD UuuNyaa Tools* / *MMD UuuNyaa Toolsの使い方* |
 
+### MMD Rigify Integration
 | [![How to use MMD UuuNyaa Tools's MMD Rigify integration feature](https://img.youtube.com/vi/av9rYRu0F8c/0.jpg)](https://youtu.be/av9rYRu0F8c) |
 |:--:|
 | *MMD Rigify integration feature* / *MMD Rigify統合機能の使い方* |
-
-### MMD Rigify Integration
 
 #### Convert a MMD armature to Rigify compatible
 1. Select a target **MMD armature**
@@ -179,6 +178,38 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 | ![Liquid Water](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_WATER.png) | ![Liquid Cloudy](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_CLOUDY.png) |
 |:--:|:--:|
 | *Liquid Water* | *Liquid Cloudy* |
+
+### Setup material adjuster
+| [![How to use Material Adjust feature](https://img.youtube.com/vi/LCd-8kv3utQ/0.jpg)](https://youtu.be/LCd-8kv3utQ) |
+|:--:|
+| *Material Adjust feature* / *マテリアル調整機能の使い方* |
+
+
+1. Goto Properties > Material Properties > **MMD UuuNyaa Material Adjuster** Panel
+2. Choose **Adjuster**
+
+![UuuNyaa Material Adjuster Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaMaterialAdjusterPanel.jpg)
+
+This feature only supports materials that are output from a Principled BSDF.
+
+#### Subsurface Adjuster
+This adjuster uses Ambient Occlusion to apply a strong subsurface effect to thin areas of the mesh.
+
+| Property | Description |
+|:--:|:--:|
+| Min | Specify the minimum Subsurface value |
+| Max | Specify the maximum Subsurface value |
+| Blood Color | Specify the Subsurface Color |
+
+#### Wet Adjuster
+This adjuster uses vertex color to apply a wetting effect.
+The red channel of the vertex color corresponds to the wet 0 ⇔ 1 dry state.
+You can also switch between multiple vertex colors.
+
+| Property | Description |
+|:--:|:--:|
+| Specular | Specify the base Specular |
+| Roughness | Specify the base Roughness |
 
 ### Preferences
 1. Open the Blender User Preferences menu and select the Add-ons tab (***Edit > Preferences... > Add-ons***)
