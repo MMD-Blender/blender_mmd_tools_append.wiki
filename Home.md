@@ -204,6 +204,10 @@ This adjuster uses Ambient Occlusion to apply a strong subsurface effect to thin
 #### Wet Adjuster
 This adjuster uses vertex color to apply a wetting effect.
 The red channel of the vertex color corresponds to the wet 0 ⇔ 1 dry state.
+| !["Wet" vertex color](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-vertex_color.jpg) | ![Result](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-result.jpg) |
+|:--:|:--:|
+| "Wet" vertex color | Result |
+
 You can also switch between multiple vertex colors.
 
 | Property | Description |
