@@ -161,7 +161,6 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | *Fabric Cotton* / 綿 コットン | *Fabric Silk* / 絹 シルク | *Fabric Bump* / 布地 凹凸 | *Fabric Wave* / 布地 波形 | *Fabric Knit* / 編物 | *Fabric Leather* / 革 |
 
-
 | ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_EMISSION.png) | ![Plastic Bump](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_BUMP.png) |
 |:--:|:--:|:--:|:--:|
 | *Plastic Gloss* / 樹脂 光沢 | *Plastic Matte* / 樹脂 つや消し | *Plastic Emission* / 樹脂 発光 | *Plastic Bump* / 樹脂 凹凸 |
@@ -170,9 +169,9 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 |:--:|:--:|
 | *Metal Noble* / 貴金属 | *Metal Base* / 卑金属 |
 
-| ![Gem](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_GEM.png) |
+| ![Stone Gem](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_STONE_GEM.png) |
 |:--:|
-| *Gem* / 宝石|
+| *Stone Gem* / 石 宝石 |
 
 | ![Liquid Water](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_WATER.png) | ![Liquid Cloudy](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_CLOUDY.png) |
 |:--:|:--:|
