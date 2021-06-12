@@ -172,9 +172,9 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |:--:|:--:|
 | *Metal Noble* | *Metal Base* |
 
-| ![Gem](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_GEM.png) |
+| ![Stone Gem](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_STONE_GEM.png) |
 |:--:|
-| *Gem* |
+| *Stone Gem* |
 
 | ![Liquid Water](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_WATER.png) | ![Liquid Cloudy](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_CLOUDY.png) |
 |:--:|:--:|
