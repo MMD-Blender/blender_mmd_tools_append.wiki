@@ -130,9 +130,9 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 2. Choose **lighting thumbnail icon**
 
 #### Available lighting presets
-| <img alt="Left Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_LEFT_ACCENT.png" width="128" height="128"> | <img alt="Left Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_GOD_RAY.png" width="128" height="128"> | <img alt="Backlight" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_BACKLIGHT.png" width="128" height="128"> |
-|:--:|:--:|:--:|
-| *Left Accent* | *God Ray* | *Backlight* |
+| <img alt="Left Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_LEFT_ACCENT.png" width="128" height="128"> | <img alt="Double Side Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_DOUBLE_SIDE_ACCENT.png" width="128" height="128"> | <img alt="God Ray" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_GOD_RAY.png" width="128" height="128"> | <img alt="Backlight" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_BACKLIGHT.png" width="128" height="128"> | <img alt="Light Probe Grid" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_LIGHT_PROBE_GRID.png" width="128" height="128"> |
+|:--:|:--:|:--:|:--:|:--:|
+| *Left Accent* | *Double Side Accent* | *God Ray* | *Backlight* | *Light Probe Grid* |
 
 ### Setup materials
 1. Goto Properties > Material Properties > **MMD UuuNyaa Material** Panel
