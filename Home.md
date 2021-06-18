@@ -184,7 +184,6 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |:--:|
 | *Material Adjust feature* / *マテリアル調整機能の使い方* |
 
-
 1. Goto Properties > Material Properties > **MMD UuuNyaa Material Adjuster** Panel
 2. Choose **Adjuster**
 
@@ -214,6 +213,13 @@ You can also switch between multiple vertex colors.
 |:--:|:--:|
 | Specular | Specify the base Specular |
 | Roughness | Specify the base Roughness |
+
+### Generate Skin Hair
+| [![How to use Skin hair generate feature](https://img.youtube.com/vi/sNPoXB1eVlQ/0.jpg)](https://youtu.be/sNPoXB1eVlQ) |
+|:--:|
+| *How to use Skin hair generate feature/体毛生成機能の使い方* |
+
+1. Select 3D View > Add > Mesh > UuuNyaa Extras > **Skin Hair**
 
 ### Preferences
 1. Open the Blender User Preferences menu and select the Add-ons tab (***Edit > Preferences... > Add-ons***)
