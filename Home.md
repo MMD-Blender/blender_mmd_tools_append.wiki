@@ -130,9 +130,9 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 2. Choose **lighting thumbnail icon**
 
 #### Available lighting presets
-| <img alt="Left Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_LEFT_ACCENT.png" width="128" height="128"> | <img alt="Double Side Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_DOUBLE_SIDE_ACCENT.png" width="128" height="128"> | <img alt="God Ray" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_GOD_RAY.png" width="128" height="128"> | <img alt="Backlight" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_BACKLIGHT.png" width="128" height="128"> | <img alt="Light Probe Grid" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_LIGHT_PROBE_GRID.png" width="128" height="128"> |
-|:--:|:--:|:--:|:--:|:--:|
-| *Left Accent* | *Double Side Accent* | *God Ray* | *Backlight* | *Light Probe Grid* |
+| <img alt="Left Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_LEFT_ACCENT.png" width="128" height="128"> | <img alt="Double Side Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_DOUBLE_SIDE_ACCENT.png" width="128" height="128"> | <img alt="God Ray" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_GOD_RAY.png" width="128" height="128"> | <img alt="Backlight" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_BACKLIGHT.png" width="128" height="128"> | <img alt="Shadowless" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_SHADOWLESS.png" width="128" height="128"> | <img alt="Light Probe Grid" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_LIGHT_PROBE_GRID.png" width="128" height="128"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| *Left Accent* | *Double Side Accent* | *God Ray* | *Backlight* | *Shadowless* | *Light Probe Grid* |
 
 ### Setup materials
 1. Goto Properties > Material Properties > **MMD UuuNyaa Material** Panel
@@ -179,6 +179,17 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |:--:|:--:|
 | *Liquid Water* | *Liquid Cloudy* |
 
+#### Artistic materials
+
+| [![How to use Watercolor material](https://img.youtube.com/vi/UkefaCNpmeU/0.jpg)](https://youtu.be/UkefaCNpmeU) |
+|:--:|
+| *Watercolor material* / *水彩画マテリアル* |
+
+| ![Artistic Watercolor](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_ARTISTIC_WATERCOLOR.png) |
+|:--:|
+| *Artistic Watercolor* |
+
+
 ### Setup material adjuster
 | [![How to use Material Adjust feature](https://img.youtube.com/vi/LCd-8kv3utQ/0.jpg)](https://youtu.be/LCd-8kv3utQ) |
 |:--:|
@@ -214,6 +225,16 @@ You can also switch between multiple vertex colors.
 | Specular | Specify the base Specular |
 | Roughness | Specify the base Roughness |
 
+### Physics Converter
+| [![How to use Physics Adjuster feature](https://img.youtube.com/vi/pRJNJDFSYfk/0.jpg)](https://youtu.be/pRJNJDFSYfk) |
+|:--:|
+| *How to use Physics Adjuster feature/物理調整機能の使い方* |
+
+1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Physics** Panel
+2. Select **rigid bodies** to be converted<br>You can select the related rigid bodies
+3. Select **a mesh** to be deformed
+4. Press **Rigid Body to Cloth**
+
 ### Generate Skin Hair
 | [![How to use Skin hair generate feature](https://img.youtube.com/vi/sNPoXB1eVlQ/0.jpg)](https://youtu.be/sNPoXB1eVlQ) |
 |:--:|
@@ -232,7 +253,7 @@ You can also switch between multiple vertex colors.
 mmd_uuunyaa_tools needs your contribution!
 
 - Feature/Asset requests (material, lighting, etc)
-- Document writing
+- Document writing / translation
 - Asset creation (lighting, materials, accessories, etc)
 - Asset maintenance
 - Software development
@@ -242,3 +263,4 @@ If you are interested in any of the above, please contact me via the [issues](/U
 ## Credits
 - Lighting thumbnail images depict the character "Hatsune Miku" of Crypton Future Media, Inc. under the [Piapro Character License](http://piapro.jp/license/pcl/summary).
 - UuuNyaa Asset Search Panel image depict the character "Aether", "Lumine", "Venti", "Fischl" of miHoYo Limited.
+- Rigid body Physics to Cloth Physics feature is the work of [小威廉伯爵](https://github.com/958261649/Miku_Miku_Rig). It was ported with his permission.
