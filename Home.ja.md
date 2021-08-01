@@ -23,7 +23,7 @@ mmd_uuunyaaa_toolsをインストールする最も簡単な方法は、Blender�
 ![Install video](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/install.gif)
 
 ### 動作環境
- - Blender **2.83** 以降
+ - Blender **2.83 LTS** または **2.93 LTS**
  - blender_mmd_tools **v0.7.0** 以降
 
 #### (任意) Rigifyアドオン
