@@ -24,7 +24,7 @@ The easiest way to install the mmd_uuunyaa_tools is to do so through directly th
 ![Install video](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/install.gif)
 
 ### Requirements
- - Blender **2.83** or later
+ - Blender **2.83 LTS** or **2.93 LTS**
  - blender_mmd_tools **v0.7.0** or later
 
 #### (Optional) Rigify add-on
