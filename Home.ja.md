@@ -1,7 +1,7 @@
 # mmd_uuunyaa_toolsのwikiへようこそ！
 **[Click here for the English page!](./Home)**
 
-mmd_uuunyaa_toolsは[powroupi/blender_mmd_tools](https://github.com/powroupi/blender_mmd_tools)と連携してシーン、モデル、マテリアルを調整するためのBlenderアドオンです。
+mmd_uuunyaa_toolsは[MMD Tools](https://mmd-blender.fandom.com/ja/wiki/MMD_Tools)と連携してシーン、モデル、マテリアルを調整するためのBlenderアドオンです。
 
 ## インストール
 
