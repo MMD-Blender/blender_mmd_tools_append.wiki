@@ -1,31 +1,31 @@
-# Welcome to the mmd_uuunyaa_tools wiki!
+# Welcome to the mmd_tools_append wiki!
 **[日本語ページはこちら！](./Home.ja)**
 
-mmd_uuunyaa_tools is a blender addon for adjust scenes, models and materials in concert with [MMD Tools](https://mmd-blender.fandom.com/wiki/MMD_Tools).
+mmd_tools_append is a blender addon for adjust scenes, models and materials in concert with [MMD Tools](https://mmd-blender.fandom.com/wiki/MMD_Tools).
 
 mmd_uuunyaa_toolsは[MMD Tools](https://mmd-blender.fandom.com/ja/wiki/MMD_Tools)と連携してシーン、モデル、マテリアルを調整するためのBlenderアドオンです。
 
 ## Installation
 
 ### Download
-Download mmd_uuunyaa_tools from [the github release page](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/releases)
- - https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/releases
+Download mmd_tools_append from [the github release page](https://github.com/MMD-Blender/blender_mmd_tools_append/releases)
+ - https://github.com/MMD-Blender/blender_mmd_tools_append/releases
 
 ### Installing the Addon
 Only one version of the addon should be installed at a time. If you are updating the addon to a new version, the previous version must be first uninstalled.
 
-The easiest way to install the mmd_uuunyaa_tools is to do so through directly through Blender:
+The easiest way to install the mmd_tools_append is to do so through directly through Blender:
 
 1. Open the Blender User Preferences menu and select the Add-ons tab (***Edit > Preferences... > Add-ons***)
-2. Click the ***Install...*** button at the top of the Add-ons menu. This will open a file menu where you can select the mmd_uuunyaa_tools addon .zip file.
-3. After installing the addon .zip file, Blender will filter the addons list to only show the mmd_uuunyaa_tools addon. ***Click the checkbox*** next to the title to enable the addon.
+2. Click the ***Install...*** button at the top of the Add-ons menu. This will open a file menu where you can select the mmd_tools_append addon .zip file.
+3. After installing the addon .zip file, Blender will filter the addons list to only show the mmd_tools_append addon. ***Click the checkbox*** next to the title to enable the addon.
 4. ***Restart Blender***. A Blender restart is maybe required to complete the installation.
 
-![Install video](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/install.gif)
+![Install video](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/install.gif)
 
 ### Requirements
- - Blender **2.83 LTS** or **2.93 LTS**
- - blender_mmd_tools **v0.7.0** or later
+ - Blender **4.2 LTS** or **4.5 LTS**
+ - blender_mmd_tools **v4.2.1** or later
 
 #### (Optional) Rigify add-on
 If you want to use [MMD Rigify Integration](#mmd-rigify-integration) feature.
@@ -62,7 +62,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 1. Select a target **MMD armature**
 2. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
 3. Press **Add Metarig**
-    * check the **Clean Koikatsu Armature** if you want to use koikatsu export models [#23](/UuuNyaa/blender_mmd_uuunyaa_tools/issues/23#issuecomment-840535061)
+    * check the **Clean Koikatsu Armature** if you want to use koikatsu export models [#23](/MMD-Blender/blender_mmd_tools_append/issues/23#issuecomment-840535061)
 4. Select the **Metarig** that was added
 5. Goto Properties > Object Data Properties > **Rigify Buttons** Panel
 6. Press **Generate Rig**
@@ -80,7 +80,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 1. Select a target **Armature**
 2. Goto 3D Viewport > Sidebar > Item > **UuuNyaa MMD Rigify** Panel
 
-![UuuNyaa MMD Rigify Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaMMDRigifyPanel.jpg)
+![UuuNyaa MMD Rigify Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMMDRigifyPanel.jpg)
 
 | Property | Range | Description |
 |--|:--:|--|
@@ -96,7 +96,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 1. Goto 3D Viewport > Sidebar > Assets > **UuuNyaa Asset Search** Panel
 2. Use **Query and Results**
 
-![UuuNyaa Asset Search Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetSearchPanel.jpg)
+![UuuNyaa Asset Search Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaAssetSearchPanel.jpg)
 
 #### Icons in the search results
 | Icon | State | Description | Storage path in [Preferences](#Preferences) |
@@ -107,14 +107,14 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 
 
 #### How to use unofficial assets
-[Click here for the list of available assets](/UuuNyaa/blender_mmd_assets/issues).
+[Click here for the list of available assets](/MMD-Blender/blender_mmd_assets/issues).
 1. Goto 3D Viewport > Sidebar > Assets > **UuuNyaa Assets Operator** Panel
 2. Open **▼ Debug** pane
 3. Edit **Query to `{'state': 'open', 'milestone': 1}`**
 4. Press **Update Assets JSON by query**
 5. Press **Reload Asset JSONs**
 
-![UuuNyaa Assets Operator Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaAssetOperatorPanel-use_unofficial_assets.jpg)
+![UuuNyaa Assets Operator Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaAssetOperatorPanel-use_unofficial_assets.jpg)
 
 ### Setup Eevee render
 1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
@@ -130,7 +130,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 2. Choose **lighting thumbnail icon**
 
 #### Available lighting presets
-| <img alt="Left Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_LEFT_ACCENT.png" width="128" height="128"> | <img alt="Double Side Accent" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_DOUBLE_SIDE_ACCENT.png" width="128" height="128"> | <img alt="God Ray" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_GOD_RAY.png" width="128" height="128"> | <img alt="Backlight" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_BACKLIGHT.png" width="128" height="128"> | <img alt="Shadowless" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_SHADOWLESS.png" width="128" height="128"> | <img alt="Light Probe Grid" src="https://media.githubusercontent.com/media/UuuNyaa/blender_mmd_uuunyaa_tools/main/mmd_uuunyaa_tools/thumbnails/LIGHTING_LIGHT_PROBE_GRID.png" width="128" height="128"> |
+| <img alt="Left Accent" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_LEFT_ACCENT.png" width="128" height="128"> | <img alt="Double Side Accent" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_DOUBLE_SIDE_ACCENT.png" width="128" height="128"> | <img alt="God Ray" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_GOD_RAY.png" width="128" height="128"> | <img alt="Backlight" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_BACKLIGHT.png" width="128" height="128"> | <img alt="Shadowless" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_SHADOWLESS.png" width="128" height="128"> | <img alt="Light Probe Grid" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_LIGHT_PROBE_GRID.png" width="128" height="128"> |
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | *Left Accent* | *Double Side Accent* | *God Ray* | *Backlight* | *Shadowless* | *Light Probe Grid* |
 
@@ -143,39 +143,39 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 | *Example of Metal Noble and Gem* |
 
 #### Available material presets
-| ![MATERIAL_RESET](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_RESET.png) | ![Transparent](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_TRANSPARENT.png) |
+| ![MATERIAL_RESET](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_RESET.png) | ![Transparent](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_TRANSPARENT.png) |
 |:--:|:--:|
 | *Reset* | *Transparent* |
 
-| ![Eye Highlight](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_EYE_HIGHLIGHT.png) | ![Eye White](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_EYE_WHITE.png) | ![Eye Iris](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_EYE_IRIS.png) | ![Eye Lash](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_EYE_LASH.png) |
+| ![Eye Highlight](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_EYE_HIGHLIGHT.png) | ![Eye White](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_EYE_WHITE.png) | ![Eye Iris](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_EYE_IRIS.png) | ![Eye Lash](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_EYE_LASH.png) |
 |:--:|:--:|:--:|:--:|
 | *Eye Highlight* | *Eye White* | *Eye Iris* | *Eye Lash* |
 
-| ![Hair Matte](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_HAIR_MATTE.png) |
+| ![Hair Matte](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_HAIR_MATTE.png) |
 |:--:|
 | *Hair Matte* |
 
-| ![Skin Mucosa](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_SKIN_MUCOSA.png) | ![Skin Bump](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_SKIN_BUMP.png) |
+| ![Skin Mucosa](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_SKIN_MUCOSA.png) | ![Skin Bump](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_SKIN_BUMP.png) |
 |:--:|:--:|
 | *Skin Mucosa* | *Skin Bump* |
 
-| ![Fabric Cotton](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_COTTON.png) | ![Fabric Silk](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_SILK.png) | ![Fabric Bump](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_BUMP.png) | ![Fabric Wave](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_WAVE.png) | ![Fabric Knit](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_KNIT.png) | ![Fabric Leather](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_FABRIC_LEATHER.png) |
+| ![Fabric Cotton](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_FABRIC_COTTON.png) | ![Fabric Silk](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_FABRIC_SILK.png) | ![Fabric Bump](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_FABRIC_BUMP.png) | ![Fabric Wave](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_FABRIC_WAVE.png) | ![Fabric Knit](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_FABRIC_KNIT.png) | ![Fabric Leather](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_FABRIC_LEATHER.png) |
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | *Fabric Cotton* | *Fabric Silk* | *Fabric Bump* | *Fabric Wave* | *Fabric Knit* | *Fabric Leather* |
 
-| ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_EMISSION.png) | ![Plastic Bump](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_PLASTIC_BUMP.png) |
+| ![Plastic Gloss](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_EMISSION.png) | ![Plastic Bump](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_BUMP.png) |
 |:--:|:--:|:--:|:--:|
 | *Plastic Gloss* | *Plastic Matte* | *Plastic Emission* | *Plastic Bump* |
 
-| ![Metal Noble](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_METAL_NOBLE.png) | ![Metal Base](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_METAL_BASE.png) |
+| ![Metal Noble](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_METAL_NOBLE.png) | ![Metal Base](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_METAL_BASE.png) |
 |:--:|:--:|
 | *Metal Noble* | *Metal Base* |
 
-| ![Stone Gem](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_STONE_GEM.png) |
+| ![Stone Gem](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_STONE_GEM.png) |
 |:--:|
 | *Stone Gem* |
 
-| ![Liquid Water](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_WATER.png) | ![Liquid Cloudy](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_LIQUID_CLOUDY.png) |
+| ![Liquid Water](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_LIQUID_WATER.png) | ![Liquid Cloudy](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_LIQUID_CLOUDY.png) |
 |:--:|:--:|
 | *Liquid Water* | *Liquid Cloudy* |
 
@@ -185,7 +185,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |:--:|
 | *Watercolor material* / *水彩画マテリアル* |
 
-| ![Artistic Watercolor](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/blob/main/mmd_uuunyaa_tools/thumbnails/MATERIAL_ARTISTIC_WATERCOLOR.png) |
+| ![Artistic Watercolor](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_ARTISTIC_WATERCOLOR.png) |
 |:--:|
 | *Artistic Watercolor* |
 
@@ -198,7 +198,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 1. Goto Properties > Material Properties > **MMD UuuNyaa Material Adjuster** Panel
 2. Choose **Adjuster**
 
-![UuuNyaa Material Adjuster Panel](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaMaterialAdjusterPanel.jpg)
+![UuuNyaa Material Adjuster Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjusterPanel.jpg)
 
 This feature only supports materials that are output from a Principled BSDF.
 
@@ -214,7 +214,7 @@ This adjuster uses Ambient Occlusion to apply a strong subsurface effect to thin
 #### Wet Adjuster
 This adjuster uses vertex color to apply a wetting effect.
 The red channel of the vertex color corresponds to the wet 0 ⇔ 1 dry state.
-| !["Wet" vertex color](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-vertex_color.jpg) | ![Result](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-result.jpg) |
+| !["Wet" vertex color](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-vertex_color.jpg) | ![Result](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-result.jpg) |
 |:--:|:--:|
 | "Wet" vertex color | Result |
 
@@ -245,12 +245,12 @@ You can also switch between multiple vertex colors.
 ### Preferences
 1. Open the Blender User Preferences menu and select the Add-ons tab (***Edit > Preferences... > Add-ons***)
 2. Type ***"mmd" to 🔍 search box*** at the top of the Add-ons menu.
-3. Open the ***Object: mmd_uuunyaa_tools***
+3. Open the ***MMD Tools Append***
 
-![Preferences](https://github.com/UuuNyaa/blender_mmd_uuunyaa_tools/wiki/images/Preferences.jpg)
+![Preferences](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/Preferences.jpg)
 
 ## Contribution
-mmd_uuunyaa_tools needs your contribution!
+mmd_tools_append needs your contribution!
 
 - Feature/Asset requests (material, lighting, etc)
 - Document writing / translation
@@ -258,7 +258,7 @@ mmd_uuunyaa_tools needs your contribution!
 - Asset maintenance
 - Software development
 
-If you are interested in any of the above, please contact me via the [issues](/UuuNyaa/blender_mmd_uuunyaa_tools/issues).
+If you are interested in any of the above, please contact me via the [issues](/MMD-Blender/blender_mmd_tools_append/issues).
 
 ## Credits
 - Lighting thumbnail images depict the character "Hatsune Miku" of Crypton Future Media, Inc. under the [Piapro Character License](http://piapro.jp/license/pcl/summary).
