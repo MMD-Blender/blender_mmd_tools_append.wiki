@@ -76,6 +76,12 @@ mmd_tools_appendをインストールする最も簡単な方法は、Blenderの
 3. **Convert to MMD compatible** ボタンを押す
 4. **Apply MMD rest pose** ボタンを押す
 
+#### Rigifyリグを解除
+
+<img src="https://github.com/user-attachments/assets/3f7e00fa-c60d-40fc-950f-f25bbcc1acc0" alt="preview_derigger" width=50%>
+
+Rigifyリグを解除してコントロールボーンを自動的に削除します (変形ボーンのみ残ります)。Rigifyモデルを変換するときに便利です。
+
 #### アーマチュアプロパティの制御
 1. 対象とする **アーマチュア** を選択する
 2. 3D Viewport > Sidebar > Item > **MMD Append Rigify** パネルを開く
