@@ -76,6 +76,12 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 3. Press **Convert to MMD compatible**
 4. Press **Apply MMD rest pose**
 
+#### Rigify de-rigger
+
+<img src="https://github.com/user-attachments/assets/3f7e00fa-c60d-40fc-950f-f25bbcc1acc0" alt="preview_derigger" width=50%>
+
+You can de-rig Rigify to remove control bones automatically (only DEF- bones will remain.) This will come in handy when converting Rigify models.
+
 #### Control the armature properties
 1. Select a target **Armature**
 2. Goto 3D Viewport > Sidebar > Item > **UuuNyaa MMD Rigify** Panel
