@@ -10,8 +10,7 @@ mmd_tools_append は [github のリリースページ](https://github.com/MMD-Bl
  - https://github.com/MMD-Blender/blender_mmd_tools_append/releases
 
 ### アドオンのインストール
-
-アドオンは1つのバージョンだけをインストールする必要があります。アドオンを新しいバージョンに更新する場合は、まず前のバージョンをアンインストールする必要があります。
+アドオンは1つのバージョンだけをインストールするようにしてください。アドオンを新しいバージョンに更新する場合は、まず前のバージョンをアンインストールする必要があります。
 
 mmd_tools_appendをインストールする最も簡単な方法は、Blenderの画面から直接インストールすることです。
 
@@ -35,13 +34,12 @@ mmd_tools_appendをインストールする最も簡単な方法は、Blenderの
 [アセット検索](#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E6%A4%9C%E7%B4%A2)で7-zipアーカイブを展開したいとき
 | OS | インストール手順 |
 |--|--|
-| Windows | https://www.newsgroupreviews.com/7-zip-installation.html |
+| Windows | https://www.newsgroupreviews.com/7-zip-installation.html<br>そしてPATHに追加し、OSを再起動してください。 |
 | Linux | `sudo {apt,yum,dnf,snap} install p7zip-full` コマンドを実行 |
 | macOS | `{sudo port,brew} install p7zip` コマンドを実行 |
 
 #### (任意) WinRARまたはunrar
 [アセット検索](#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E6%A4%9C%E7%B4%A2)でRARアーカイブを展開したいとき
-
 | OS | インストール手順 |
 |--|--|
 | Windows | [WinRAR インストール方法](https://www.google.com/search?q=WinRAR+%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)<br>そしてPATHに追加します。 |
@@ -53,16 +51,16 @@ mmd_tools_appendをインストールする最も簡単な方法は、Blenderの
 |:--:|
 | *MMD UuuNyaa Toolsの使い方* / *How to use MMD UuuNyaa Tools* |
 
+### MMD Rigify統合
 | [![How to use MMD UuuNyaa Tools's MMD Rigify integration feature](https://img.youtube.com/vi/av9rYRu0F8c/0.jpg)](https://youtu.be/av9rYRu0F8c) |
 |:--:|
 | *MMD Rigify integration feature* / *MMD Rigify統合機能の使い方* |
-
-### MMD Rigify統合
 
 #### MMDアーマチュアをRigify互換化
 1. 対象とする **MMDアーマチュア** を選択する
 2. 3D Viewport > Sidebar > MMD > **Append Operator** パネルを開く
 3. **Add Metarig** ボタンを押す
+    * コイカツから書き出したモデルを使いたい時は**コイカツアーマチュアを整理**を有効にしてください [#23](/MMD-Blender/blender_mmd_tools_append/issues/23#issuecomment-840535061)
 4. 追加された **Metarig** を選択する
 5. Properties > Object Data Properties > **Rigify Buttons** パネルを開く
 6. **Generate Rig** ボタンを押す
@@ -120,24 +118,23 @@ Rigifyリグを解除してコントロールボーンを自動的に削除し�
 
 ![Append Assets Operator Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaAssetOperatorPanel-use_unofficial_assets.jpg)
 
-
 ### Eeveeレンダーの設定
 1. 3Dビューポート > サイドバー > MMD > **Append Operator** パネルを開く
-2. **Setup Render Engine for Eevee** ボタンを押す
+2. **レンダーエンジンをEevee用に設定** ボタンを押す
 
-#### Eevee用シェーダー変換
+<!--#### Eevee用シェーダー変換
 1. 対象のメッシュを選択する
 2. 3Dビューポート > サイドバー > MMD > **Append Operator** パネルを開く
-3. **Convert Shaders for Eevee** ボタンを押す
+3. **Convert Shaders for Eevee** ボタンを押す-->
 
 ### 照明の設定
 1. プロパティ > ワールドプロパティ > **MMD Append Lighting** パネルを開く
 2. **照明サムネイルアイコン** を選択する
 
 #### 利用可能な照明
-| <img alt="Left Accent" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_LEFT_ACCENT.png" width="128" height="128"> | <img alt="Left Accent" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_GOD_RAY.png" width="128" height="128"> | <img alt="Backlight" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_BACKLIGHT.png" width="128" height="128"> |
-|:--:|:--:|:--:|
-| *Left Accent* / 左アクセント | *God Ray* / ゴッドレイ | *Backlight* / バックライト |
+| <img alt="Left Accent" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_LEFT_ACCENT.png" width="128" height="128"> | <img alt="Double Side Accent" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_DOUBLE_SIDE_ACCENT.png" width="128" height="128"> | <img alt="God Ray" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_GOD_RAY.png" width="128" height="128"> | <img alt="Backlight" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_BACKLIGHT.png" width="128" height="128"> | <img alt="Shadowless" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_SHADOWLESS.png" width="128" height="128"> | <img alt="Light Probe Grid" src="https://media.githubusercontent.com/media/MMD-Blender/blender_mmd_tools_append/main/mmd_tools_append/thumbnails/LIGHTING_LIGHT_PROBE_GRID.png" width="128" height="128"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| *Left Accent* / 左アクセント | *Double Side Accent* / 両サイドアクセント | *God Ray* / ゴッドレイ | *Backlight* / バックライト | *Shadowless* / 影なし | *Light Probe Grid* / ライトプローブグリッド |
 
 ### マテリアルの設定
 1. プロパティ > マテリアルプロパティ > **MMD Append Material** パネルを開く
@@ -184,6 +181,69 @@ Rigifyリグを解除してコントロールボーンを自動的に削除し�
 |:--:|:--:|
 | *Liquid Water* / 水 | *Liquid Cloudy* / 液体 白濁 |
 
+#### 芸術的マテリアル
+
+| [![水彩画マテリアルの使い方](https://img.youtube.com/vi/UkefaCNpmeU/0.jpg)](https://youtu.be/UkefaCNpmeU) |
+|:--:|
+| *Watercolor material* / *水彩画マテリアル* |
+
+| ![Artistic Watercolor](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_ARTISTIC_WATERCOLOR.png) |
+|:--:|
+| *Artistic Watercolor* / *表現手法 水彩画* |
+
+
+### マテリアル調整器を設定する
+| [![マテリアル調整機能の使い方](https://img.youtube.com/vi/LCd-8kv3utQ/0.jpg)](https://youtu.be/LCd-8kv3utQ) |
+|:--:|
+| *マテリアル調整機能の使い方* / *Material Adjust feature* |
+
+1. プロパティ > マテリアルプロパティ > **MMD Append Material Adjuster** パネルを開く
+2. **調整器**を選ぶ
+
+![Append Material Adjuster Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjusterPanel.jpg)
+
+プリンシプルBSDFから出力されているマテリアルでのみ使えます。
+
+<!--#### Subsurface Adjuster
+This adjuster uses Ambient Occlusion to apply a strong subsurface effect to thin areas of the mesh.
+
+| Property | Description |
+|:--:|:--:|
+| Min | Specify the minimum Subsurface value |
+| Max | Specify the maximum Subsurface value |
+| Blood Color | Specify the Subsurface Color |-->
+
+#### ウェット調整
+頂点カラーを使用して潤いエフェクトを適用します。
+頂点カラーの赤チャンネルが ウェット 0 ↔︎ 1 ドライに対応しています。
+| !["Wet" vertex color](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-vertex_color.jpg) | ![Result](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-result.jpg) |
+|:--:|:--:|
+| "Wet" vertex color | Result |
+
+複数の頂点カラーを切り替えることもできます。
+
+| プロパティ | 説明 |
+|:--:|:--:|
+| スペキュラー | ベーススペキュラーを指定 |
+| 粗さ | 粗さを指定 |
+
+### Physics Converter
+| [![物理調整機能の使い方](https://img.youtube.com/vi/pRJNJDFSYfk/0.jpg)](https://youtu.be/pRJNJDFSYfk) |
+|:--:|
+| *How to use Physics Adjuster feature/物理調整機能の使い方* |
+
+1. 3D Viewport > Sidebar > MMD > **Append Physics** パネルを開く
+2. 変換する**剛体**を選ぶ<br>関連剛体を選択できます
+3. 変形させる**メッシュ** を選択する
+4. **リジッドボディをクロスに** ボタンを押す
+
+### 体毛生成
+| [![体毛生成機能の使い方](https://img.youtube.com/vi/sNPoXB1eVlQ/0.jpg)](https://youtu.be/sNPoXB1eVlQ) |
+|:--:|
+| *How to use Skin hair generate feature/体毛生成機能の使い方* |
+
+1. 3Dビュー > 追加 > メッシュ > Appendその他 > **体毛** を選択してください
+
 ### プリファレンス
 1. Blenderプリファレンスを開き、アドオンタブを選択する (***編集 > プリファレンス... > アドオン***)
 2. アドオンダイアログの上部にある ***🔍 検索ボックスに "mmd"*** と入力する
@@ -195,7 +255,7 @@ Rigifyリグを解除してコントロールボーンを自動的に削除し�
 mmd_tools_appendはあなたの貢献が必要です！
 
 - 機能/アセットの要望 (マテリアル, 照明, など)
-- ドキュメントの作成
+- ドキュメントの作成 / 翻訳
 - アセットの作成 (照明, マテリアル, アクセサリ, など)
 - アセットの管理
 - ソフトウェアの開発
@@ -205,3 +265,4 @@ mmd_tools_appendはあなたの貢献が必要です！
 ## クレジット
 - 照明サムネイル画像は[ピアプロ・キャラクター・ライセンス](http://piapro.jp/license/pcl/summary)に基づいてクリプトン・フューチャー・メディア株式会社のキャラクター「初音ミク」を描いたものです。
 - アセット検索パネル画像はmiHoYo Limitedのキャラクター「空」、「蛍」、「ウェンティ」、「フィッシュル」を描いたものです。
+- リジッドボディ-クロス変換機能は[小威廉伯爵](https://github.com/958261649/Miku_Miku_Rig)によって開発されました。作者の許可を受けて移植されました。
