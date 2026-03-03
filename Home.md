@@ -3,8 +3,6 @@
 
 mmd_tools_append is a blender addon for adjust scenes, models and materials in concert with [MMD Tools](https://mmd-blender.fandom.com/wiki/MMD_Tools).
 
-mmd_uuunyaa_toolsは[MMD Tools](https://mmd-blender.fandom.com/ja/wiki/MMD_Tools)と連携してシーン、モデル、マテリアルを調整するためのBlenderアドオンです。
-
 ## Installation
 
 ### Download
@@ -29,8 +27,8 @@ The easiest way to install the mmd_tools_append is to do so through directly thr
 
 #### (Optional) Rigify add-on
 If you want to use [MMD Rigify Integration](#mmd-rigify-integration) feature.
-- Open Blender and go to **Preferences** then the **Add-ons** tab.
-- Click **Rigging** then **Rigify** to enable the script.
+1. Open Blender and go to **Preferences** then the **Add-ons** tab.
+2. Click **Rigging** then **Rigify** to enable the script.
 
 #### (Optional) 7-zip or p7zip-full
 If you want to extract 7-zip archives in [Asset search](#asset-search) feature.
@@ -38,6 +36,7 @@ If you want to extract 7-zip archives in [Asset search](#asset-search) feature.
 |--|--|
 | Windows | https://www.newsgroupreviews.com/7-zip-installation.html<br>Then add to the PATH, and then reboot the OS. |
 | Linux | Run command `sudo {apt,yum,dnf,snap} install p7zip-full` |
+| macOS | Run command `{sudo port,brew} install p7zip` |
 
 #### (Optional) WinRAR or unrar
 If you want to extract RAR archives in [Asset search](#asset-search) feature.
@@ -45,7 +44,6 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |--|--|
 | Windows | https://www.newsgroupreviews.com/winrar-installation.html<br>Then [add to the PATH](https://www.sqlshack.com/compress-and-split-sql-database-backups-using-winrar/), and then reboot the OS. |
 | Linux | Run command `sudo {apt,yum,dnf,snap} install unrar` |
-
 
 ## Usage
 ### YouTube video available
@@ -60,7 +58,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 
 #### Convert a MMD armature to Rigify compatible
 1. Select a target **MMD armature**
-2. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
+2. Goto 3D Viewport > Sidebar > MMD > **Append Operator** Panel
 3. Press **Add Metarig**
     * check the **Clean Koikatsu Armature** if you want to use koikatsu export models [#23](/MMD-Blender/blender_mmd_tools_append/issues/23#issuecomment-840535061)
 4. Select the **Metarig** that was added
@@ -72,7 +70,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 
 #### Convert a Rigify armature to MMD compatible
 1. Select a target **Rigify armature**
-2. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
+2. Goto 3D Viewport > Sidebar > MMD > **Append Operator** Panel
 3. Press **Convert to MMD compatible**
 4. Press **Apply MMD rest pose**
 
@@ -84,9 +82,9 @@ You can de-rig Rigify to remove control bones automatically (only DEF- bones wil
 
 #### Control the armature properties
 1. Select a target **Armature**
-2. Goto 3D Viewport > Sidebar > Item > **UuuNyaa MMD Rigify** Panel
+2. Goto 3D Viewport > Sidebar > Item > **MMD Append Rigify** Panel
 
-![UuuNyaa MMD Rigify Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMMDRigifyPanel.jpg)
+![MMD Append Rigify Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMMDRigifyPanel.jpg)
 
 | Property | Range | Description |
 |--|:--:|--|
@@ -97,12 +95,11 @@ You can de-rig Rigify to remove control bones automatically (only DEF- bones wil
 | IK-FK > Arm.L/R | IK 0⇔1 FK | Arms IK-FK control switch |
 | IK-FK > Leg.L/R | IK 0⇔1 FK | Legs IK-FK control switch |
 
-
 ### Asset search
-1. Goto 3D Viewport > Sidebar > Assets > **UuuNyaa Asset Search** Panel
+1. Goto 3D Viewport > Sidebar > Assets > **Append Asset Search** Panel
 2. Use **Query and Results**
 
-![UuuNyaa Asset Search Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaAssetSearchPanel.jpg)
+![Append Asset Search Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaAssetSearchPanel.jpg)
 
 #### Icons in the search results
 | Icon | State | Description | Storage path in [Preferences](#Preferences) |
@@ -111,28 +108,27 @@ You can de-rig Rigify to remove control bones automatically (only DEF- bones wil
 | ☆ | Cached | The asset has been downloaded and is being cached | Asset Cache Folder |
 | ★ | Extracted | The asset is unpacked (eg. unzip, unrar). | Asset Extract Folder |
 
-
 #### How to use unofficial assets
 [Click here for the list of available assets](/MMD-Blender/blender_mmd_assets/issues).
-1. Goto 3D Viewport > Sidebar > Assets > **UuuNyaa Assets Operator** Panel
+1. Goto 3D Viewport > Sidebar > Assets > **Append Assets Operator** Panel
 2. Open **▼ Debug** pane
 3. Edit **Query to `{'state': 'open', 'milestone': 1}`**
 4. Press **Update Assets JSON by query**
 5. Press **Reload Asset JSONs**
 
-![UuuNyaa Assets Operator Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaAssetOperatorPanel-use_unofficial_assets.jpg)
+![Append Assets Operator Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaAssetOperatorPanel-use_unofficial_assets.jpg)
 
 ### Setup Eevee render
-1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
+1. Goto 3D Viewport > Sidebar > MMD > **Append Operator** Panel
 2. Press **Setup Render Engine for Eevee**
 
-### Convert shaders for Eevee
+<!--### Convert shaders for Eevee
 1. Select target mesh
-2. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Operator** Panel
-3. Press **Convert Shaders for Eevee**
+2. Goto 3D Viewport > Sidebar > MMD > **Append Operator** Panel
+3. Press **Convert Shaders for Eevee**-->
 
 ### Setup ligihting
-1. Goto Properties > World Properties > **MMD UuuNyaa Lighting** Panel
+1. Goto Properties > World Properties > **MMD Append Lighting** Panel
 2. Choose **lighting thumbnail icon**
 
 #### Available lighting presets
@@ -141,7 +137,7 @@ You can de-rig Rigify to remove control bones automatically (only DEF- bones wil
 | *Left Accent* | *Double Side Accent* | *God Ray* | *Backlight* | *Shadowless* | *Light Probe Grid* |
 
 ### Setup materials
-1. Goto Properties > Material Properties > **MMD UuuNyaa Material** Panel
+1. Goto Properties > Material Properties > **MMD Append Material** Panel
 2. Choose **material thumbnail icon**
 
 | ![Example of Metal Noble and Gem](https://user-images.githubusercontent.com/70152495/117554687-29ed5480-b094-11eb-879a-62f6499cc44c.gif) |
@@ -201,21 +197,21 @@ You can de-rig Rigify to remove control bones automatically (only DEF- bones wil
 |:--:|
 | *Material Adjust feature* / *マテリアル調整機能の使い方* |
 
-1. Goto Properties > Material Properties > **MMD UuuNyaa Material Adjuster** Panel
+1. Goto Properties > Material Properties > **MMD Append Material Adjuster** Panel
 2. Choose **Adjuster**
 
-![UuuNyaa Material Adjuster Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjusterPanel.jpg)
+![Append Material Adjuster Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjusterPanel.jpg)
 
 This feature only supports materials that are output from a Principled BSDF.
 
-#### Subsurface Adjuster
+<!--#### Subsurface Adjuster
 This adjuster uses Ambient Occlusion to apply a strong subsurface effect to thin areas of the mesh.
 
 | Property | Description |
 |:--:|:--:|
 | Min | Specify the minimum Subsurface value |
 | Max | Specify the maximum Subsurface value |
-| Blood Color | Specify the Subsurface Color |
+| Blood Color | Specify the Subsurface Color |-->
 
 #### Wet Adjuster
 This adjuster uses vertex color to apply a wetting effect.
@@ -236,7 +232,7 @@ You can also switch between multiple vertex colors.
 |:--:|
 | *How to use Physics Adjuster feature/物理調整機能の使い方* |
 
-1. Goto 3D Viewport > Sidebar > MMD > **UuuNyaa Physics** Panel
+1. Goto 3D Viewport > Sidebar > MMD > **Append Physics** Panel
 2. Select **rigid bodies** to be converted<br>You can select the related rigid bodies
 3. Select **a mesh** to be deformed
 4. Press **Rigid Body to Cloth**
@@ -246,7 +242,7 @@ You can also switch between multiple vertex colors.
 |:--:|
 | *How to use Skin hair generate feature/体毛生成機能の使い方* |
 
-1. Select 3D View > Add > Mesh > UuuNyaa Extras > **Skin Hair**
+1. Select 3D View > Add > Mesh > Append Extras > **Skin Hair**
 
 ### Preferences
 1. Open the Blender User Preferences menu and select the Add-ons tab (***Edit > Preferences... > Add-ons***)
@@ -268,5 +264,5 @@ If you are interested in any of the above, please contact me via the [issues](/M
 
 ## Credits
 - Lighting thumbnail images depict the character "Hatsune Miku" of Crypton Future Media, Inc. under the [Piapro Character License](http://piapro.jp/license/pcl/summary).
-- UuuNyaa Asset Search Panel image depict the character "Aether", "Lumine", "Venti", "Fischl" of miHoYo Limited.
+- Append Asset Search Panel image depict the character "Aether", "Lumine", "Venti", "Fischl" of miHoYo Limited.
 - Rigid body Physics to Cloth Physics feature is the work of [小威廉伯爵](https://github.com/958261649/Miku_Miku_Rig). It was ported with his permission.
