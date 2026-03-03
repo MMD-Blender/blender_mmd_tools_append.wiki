@@ -24,7 +24,7 @@ The easiest way to install the mmd_tools_append is to do so through directly thr
 ![Install video](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/install.gif)
 
 ### Requirements
- - Blender **4.2 LTS** or **4.5 LTS**
+ - Blender **4.2 LTS** or later
  - blender_mmd_tools **v4.2.1** or later
 
 #### (Optional) Rigify add-on
@@ -80,7 +80,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 
 <img src="https://github.com/user-attachments/assets/3f7e00fa-c60d-40fc-950f-f25bbcc1acc0" alt="preview_derigger" width=50%>
 
-You can de-rig Rigify to remove control bones automatically (only DEF- bones will remain.) This will come in handy when converting Rigify models.
+You can de-rig Rigify to remove control bones automatically (only DEF- bones will remain.) This will come in handy when converting Rigify models to MMD.
 
 #### Control the armature properties
 1. Select a target **Armature**
