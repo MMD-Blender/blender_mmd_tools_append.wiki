@@ -227,7 +227,7 @@ This adjuster uses Ambient Occlusion to apply a strong subsurface effect to thin
 | スペキュラー | ベーススペキュラーを指定 |
 | 粗さ | 粗さを指定 |
 
-### Physics Converter
+### 物理変換
 | [![物理調整機能の使い方](https://img.youtube.com/vi/pRJNJDFSYfk/0.jpg)](https://youtu.be/pRJNJDFSYfk) |
 |:--:|
 | *How to use Physics Adjuster feature/物理調整機能の使い方* |
