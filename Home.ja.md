@@ -237,6 +237,18 @@ This adjuster uses Ambient Occlusion to apply a strong subsurface effect to thin
 3. 変形させる**メッシュ** を選択する
 4. **リジッドボディをクロスに** ボタンを押す
 
+### MMDヒューマノイドを生成
+
+<img src="https://github.com/user-attachments/assets/124bb48f-2a6e-4754-bca5-fcc996183aa8" alt="rig_generator" width=50%>
+
+MMD互換のリグを自動で簡単に生成できます。足IKや英語名も設定されます。
+
+### ヒューマノイド名称変更
+
+<img src="https://github.com/user-attachments/assets/4e381723-92a7-4d12-89ee-2ac385dec6b5" alt="renamer" width=25%>
+
+MMDに対応するボーンを選択すると、MMD互換の名前に自動で変更できます。
+
 ### 体毛生成
 | [![体毛生成機能の使い方](https://img.youtube.com/vi/sNPoXB1eVlQ/0.jpg)](https://youtu.be/sNPoXB1eVlQ) |
 |:--:|
@@ -266,3 +278,4 @@ mmd_tools_appendはあなたの貢献が必要です！
 - 照明サムネイル画像は[ピアプロ・キャラクター・ライセンス](http://piapro.jp/license/pcl/summary)に基づいてクリプトン・フューチャー・メディア株式会社のキャラクター「初音ミク」を描いたものです。
 - アセット検索パネル画像はmiHoYo Limitedのキャラクター「空」、「蛍」、「ウェンティ」、「フィッシュル」を描いたものです。
 - リジッドボディ-クロス変換機能は[小威廉伯爵](https://github.com/958261649/Miku_Miku_Rig)によって開発されました。作者の許可を受けて移植されました。
+- MMDヒューマノイド生成に内蔵されている足IK生成機能は[MMD Tools Helper (Hogarth-MMD)](https://github.com/Hogarth-MMD/mmd_tools_helper) (GPLv3) から移植されました。
