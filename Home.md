@@ -237,6 +237,18 @@ You can also switch between multiple vertex colors.
 3. Select **a mesh** to be deformed
 4. Press **Rigid Body to Cloth**
 
+### MMD Humanoid rig generator
+
+<img src="https://github.com/user-attachments/assets/124bb48f-2a6e-4754-bca5-fcc996183aa8" alt="rig_generator" width=50%>
+
+Automatically generate an MMD compatible rig in one-click, complete with leg IK and English names.
+
+### Humanoid Renamer
+
+<img src="https://github.com/user-attachments/assets/4e381723-92a7-4d12-89ee-2ac385dec6b5" alt="renamer" width=25%>
+
+Select bones that correspond to MMD, and the tool will automatically rename the bones to MMD-compatible names.
+
 ### Generate Skin Hair
 | [![How to use Skin hair generate feature](https://img.youtube.com/vi/sNPoXB1eVlQ/0.jpg)](https://youtu.be/sNPoXB1eVlQ) |
 |:--:|
@@ -266,3 +278,4 @@ If you are interested in any of the above, please contact me via the [issues](/M
 - Lighting thumbnail images depict the character "Hatsune Miku" of Crypton Future Media, Inc. under the [Piapro Character License](http://piapro.jp/license/pcl/summary).
 - Append Asset Search Panel image depict the character "Aether", "Lumine", "Venti", "Fischl" of miHoYo Limited.
 - Rigid body Physics to Cloth Physics feature is the work of [小威廉伯爵](https://github.com/958261649/Miku_Miku_Rig). It was ported with his permission.
+- Leg IK maker in MMD Humanoid Generator was ported from [MMD Tools Helper (by Hogarth-MMD)](https://github.com/Hogarth-MMD/mmd_tools_helper) (GPLv3).
