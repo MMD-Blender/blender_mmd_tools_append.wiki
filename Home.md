@@ -44,6 +44,7 @@ If you want to extract RAR archives in [Asset search](#asset-search) feature.
 |--|--|
 | Windows | https://www.newsgroupreviews.com/winrar-installation.html<br>Then [add to the PATH](https://www.sqlshack.com/compress-and-split-sql-database-backups-using-winrar/), and then reboot the OS. |
 | Linux | Run command `sudo {apt,yum,dnf,snap} install unrar` |
+| macOS | Run command `{sudo port,brew} install unar` |
 
 ## Usage
 ### YouTube video available
