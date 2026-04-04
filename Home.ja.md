@@ -44,6 +44,7 @@ mmd_tools_appendをインストールする最も簡単な方法は、Blenderの
 |--|--|
 | Windows | [WinRAR インストール方法](https://www.google.com/search?q=WinRAR+%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)<br>そしてPATHに追加します。 |
 | Linux | `sudo {apt,yum,dnf,snap} install unrar` コマンドを実行 |
+| macOS | `{sudo port,brew} install unar` コマンドを実行 |
 
 ## 使用方法
 ### YouTube 解説動画
