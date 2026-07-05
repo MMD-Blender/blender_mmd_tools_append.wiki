@@ -166,9 +166,9 @@ Rigifyリグを解除してコントロールボーンを自動的に削除し�
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | *Fabric Cotton* / 綿 コットン | *Fabric Silk* / 絹 シルク | *Fabric Bump* / 布地 凹凸 | *Fabric Wave* / 布地 波形 | *Fabric Knit* / 編物 | *Fabric Leather* / 革 |
 
-| ![Plastic Gloss](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_EMISSION.png) | ![Plastic Bump](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_BUMP.png) |
-|:--:|:--:|:--:|:--:|
-| *Plastic Gloss* / 樹脂 光沢 | *Plastic Matte* / 樹脂 つや消し | *Plastic Emission* / 樹脂 発光 | *Plastic Bump* / 樹脂 凹凸 |
+| ![Plastic Gloss](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_EMISSION.png) | ![Plastic Bump](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_BUMP.png) | ![Figure](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_FIGURE.png) |
+|:--:|:--:|:--:|:--:|:--:|
+| *Plastic Gloss* / 樹脂 光沢 | *Plastic Matte* / 樹脂 つや消し | *Plastic Emission* / 樹脂 発光 | *Plastic Bump* / 樹脂 凹凸 | *Figure* / フィギュア |
 
 | ![Metal Noble](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_METAL_NOBLE.png) | ![Metal Base](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_METAL_BASE.png) |
 |:--:|:--:|
