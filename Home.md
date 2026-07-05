@@ -166,9 +166,9 @@ You can de-rig Rigify to remove control bones automatically (only DEF- bones wil
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | *Fabric Cotton* | *Fabric Silk* | *Fabric Bump* | *Fabric Wave* | *Fabric Knit* | *Fabric Leather* |
 
-| ![Plastic Gloss](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_EMISSION.png) | ![Plastic Bump](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_BUMP.png) |
-|:--:|:--:|:--:|:--:|
-| *Plastic Gloss* | *Plastic Matte* | *Plastic Emission* | *Plastic Bump* |
+| ![Plastic Gloss](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_GLOSS.png) | ![Plastic Gloss](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_MATTE.png) | ![Plastic Emission](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_EMISSION.png) | ![Plastic Bump](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_PLASTIC_BUMP.png) | ![Figure](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_FIGURE.png) |
+|:--:|:--:|:--:|:--:|:--:|
+| *Plastic Gloss* | *Plastic Matte* | *Plastic Emission* | *Plastic Bump* | *Figure* |
 
 | ![Metal Noble](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_METAL_NOBLE.png) | ![Metal Base](https://github.com/MMD-Blender/blender_mmd_tools_append/blob/main/mmd_tools_append/thumbnails/MATERIAL_METAL_BASE.png) |
 |:--:|:--:|
