@@ -216,7 +216,7 @@ This adjuster uses Ambient Occlusion to apply a strong subsurface effect to thin
 
 #### ウェット調整
 頂点カラーを使用して潤いエフェクトを適用します。
-頂点カラーの赤チャンネルが ウェット 0 ↔︎ 1 ドライに対応しています。
+頂点カラーの赤チャンネルが ウェット 0 ↔︎ 1 ドライに対応しています。つまりシアン (赤のRGBにおける反対色) が潤い度に対応します。
 | !["Wet" vertex color](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-vertex_color.jpg) | ![Result](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-result.jpg) |
 |:--:|:--:|
 | "Wet" vertex color | Result |
