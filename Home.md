@@ -216,7 +216,7 @@ This adjuster uses Ambient Occlusion to apply a strong subsurface effect to thin
 
 #### Wet Adjuster
 This adjuster uses vertex color to apply a wetting effect.
-The red channel of the vertex color corresponds to the wet 0 ⇔ 1 dry state.
+The red channel of the vertex color corresponds to the wet 0 ⇔ 1 dry state. This means cyan (opposite color of red in RGB) represents wetness.
 | !["Wet" vertex color](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-vertex_color.jpg) | ![Result](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaMaterialAdjuster-wet_adjuster-result.jpg) |
 |:--:|:--:|
 | "Wet" vertex color | Result |
