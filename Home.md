@@ -119,6 +119,14 @@ You can de-rig Rigify to remove control bones automatically (only DEF- bones wil
 
 ![Append Assets Operator Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaAssetOperatorPanel-use_unofficial_assets.jpg)
 
+#### Asset Browser integration
+
+1. Goto 3D Viewport > Sidebar > Assets > **Append Assets Operator** Panel
+2. Press **Sync to Asset Library**
+3. Open Asset Browser and select **MMD Append Assets**
+
+<img src="https://github.com/user-attachments/assets/f8d3dfd7-1251-428a-98dc-5d46c5077078" alt="library" width=50%>
+
 ### Setup Eevee render
 1. Goto 3D Viewport > Sidebar > MMD > **Append Operator** Panel
 2. Press **Setup Render Engine for Eevee**
