@@ -119,6 +119,14 @@ Rigifyリグを解除してコントロールボーンを自動的に削除し�
 
 ![Append Assets Operator Panel](https://github.com/MMD-Blender/blender_mmd_tools_append/wiki/images/UuuNyaaAssetOperatorPanel-use_unofficial_assets.jpg)
 
+#### アセットブラウザー統合
+
+1. 3Dビューポート > サイドバー > Assets > **Append Assets Operator** パネルを開く
+2. **アセットライブラリに同期** ボタンを押す
+3. アセットブラウザーを開き **MMD Append Assets** を選択する
+
+<img src="https://github.com/user-attachments/assets/f8d3dfd7-1251-428a-98dc-5d46c5077078" alt="library" width=50%>
+
 ### Eeveeレンダーの設定
 1. 3Dビューポート > サイドバー > MMD > **Append Operator** パネルを開く
 2. **レンダーエンジンをEevee用に設定** ボタンを押す
